@@ -48,7 +48,7 @@ flowchart LR
 
 ## 本机运行
 
-下载源码后可以直接打开 `docs/index.html`。Python 3.9+ 可启动单机服务。
+下载源码后可以直接打开 `docs/offline.html`。Python 3.9+ 可启动单机服务。
 
 ```sh
 python3 -B build.py

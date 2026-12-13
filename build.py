@@ -10,10 +10,10 @@ def read(name):
     return (ROOT/name).read_text(encoding="utf-8")
 
 def bundle():
-    def inline(match):
+    def inline(match, offline=True):
         name=match.group(1)
         js=read(name)
-        if name=="reader.js":
+        if offline and name=="reader.js":
             for filename,original in (("pdf.min.mjs","'./pdf.min.mjs'"),
                     ("pdf.worker.min.mjs","new URL('./pdf.worker.min.mjs',location.href).href")):
                 encoded=base64.b64encode((ROOT/filename).read_bytes()).decode()
@@ -34,7 +34,11 @@ def bundle():
     dest.write_bytes(result.encode("utf-8"))
     site=ROOT/'docs'
     site.mkdir(exist_ok=True)
-    (site/'index.html').write_bytes(dest.read_bytes())
+    (site/'offline.html').write_bytes(dest.read_bytes())
+    web=re.sub(r'<script src="([a-z-]+\.js)"></script>',lambda match:inline(match,False),src)
+    (site/'index.html').write_text(web,encoding='utf-8')
+    for module in ['pdf.min.mjs','pdf.worker.min.mjs','PDFJS-LICENSE']:
+        (site/module).write_bytes((ROOT/module).read_bytes())
     (site/'.nojekyll').touch()
     print(dest.name,hashlib.sha256(dest.read_bytes()).hexdigest())
 if __name__=="__main__":

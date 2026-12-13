@@ -192,7 +192,7 @@ class App(BaseHTTPRequestHandler):
                                         mineru=bool(mineru_bridge.command)))
         if self.path != "/":
             return self.reply(404, {})
-        self.reply(200, (Path(__file__).parent/"docs"/"index.html").read_bytes())
+        self.reply(200, (Path(__file__).parent/"docs"/"offline.html").read_bytes())
 
     def do_POST(self):
         if self.headers.get("Origin") != origin or self.headers.get("Host") != "127.0.0.1:8765":

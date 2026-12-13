@@ -1,6 +1,6 @@
 # PaperClaim 安装与复现
 
-从仓库根目录执行 `python3 -B build.py` 生成单文件网页，也可直接打开 `docs/index.html`。
+从仓库根目录执行 `python3 -B build.py` 生成单文件网页，也可直接打开 `docs/offline.html`。
 
 本版将 MinerU 的结构化表格接入 PaperClaim。选列窗口同时显示 PDF 原图、MinerU 单元格值和已定位的证据。你确认后，原 Verifier 核查主张的比较方向、差值或相对变化。别名纠错仍可回放、应用、导出和撤回。
 

@@ -8,14 +8,14 @@ async function test(){
   const sentence='The orchard study monitored thirty trees during spring.';
   await page.setContent('<p>'+sentence+'</p><p>Workers recorded leaf counts on Mondays.</p>');
   const buffer=await page.pdf();
-  const url=process.argv[3]||pathToFileURL(path.resolve(__dirname,'../docs/index.html')).href;
+  const url=process.argv[3]||pathToFileURL(path.resolve(__dirname,'../docs/offline.html')).href;
   const unexpected=[],errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.route(/^https?:/,r=>{
-    if(r.request().url()===url&&r.request().method()==='GET')return r.continue();
+    if([url,new URL('pdf.min.mjs',url).href,new URL('pdf.worker.min.mjs',url).href].includes(r.request().url())&&r.request().method()==='GET')return r.continue();
     unexpected.push(r.request().url());return r.abort()
   });
-  await page.goto(url);page.setDefaultTimeout(18000);
+  await page.goto(url,{timeout:90000});page.setDefaultTimeout(process.argv[3]?150000:18000);
   const open=async file=>{await page.setInputFiles('#pick',file);await page.waitForSelector('#paperView canvas')};
   const run=async text=>{await page.fill('#draft',text);await page.click('#send')};
   await open({name:'orchard.pdf',mimeType:'application/pdf',buffer});
