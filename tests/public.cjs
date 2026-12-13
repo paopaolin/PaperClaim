@@ -13,6 +13,8 @@ async function test(){
   page.on('pageerror',e=>errors.push(e.message));
   const allowed=[url,new URL('pdf.min.mjs',url).href,new URL('pdf.worker.min.mjs',url).href];
   if(url==='http://127.0.0.1:8765/')allowed.push(url+'local/status');
+  const chunks=require('node:fs').readdirSync(path.resolve(__dirname,'../docs/reader'));
+  for(const chunk of chunks)for(const suffix of ['','?retry=1','?retry=2'])allowed.push(new URL('reader/'+chunk+suffix,url).href);
   await page.route(/^https?:/,r=>{
     if(allowed.includes(r.request().url())&&r.request().method()==='GET')return r.continue();
     unexpected.push(r.request().url());return r.abort()

@@ -67,3 +67,5 @@ python3 -B tests/mineru_live.py --mineru "/path/to/mineru" "/path/to/lora-v2.pdf
 `python3 -B build.py` 同时生成本地单文件 `docs/offline.html` 和按需加载 PDF 组件的 `docs/index.html`。网页服务器需将 `.mjs` 作为 JavaScript 提供。GitHub Pages 的发布来源为 main 分支的 /docs。完整本机服务读取 offline.html，不需要访问公网。使用 `node tests/report.cjs` 可把 REPORT.md 的五个节段排成 A4 PDF，依赖 Playwright、Chromium 和中文字体。
 
 测试线上地址时，运行 `node tests/public.cjs /path/to/RAG-Anything_2510.12323v1.pdf https://paopaolin.github.io/PaperClaim/`。省略最后一个参数将改用本地离线文件。浏览器测试仅放行网站自身的页面和 PDF.js 静态资源。测试回环地址时还会放行本机服务状态查询。
+
+公网首次打开本地 PDF 时，页面会从本站并发加载 22 个小文件（每个至多 24 KiB），仅重试失败的部分，合并解压后核对两个组件的 SHA-256。无法分段加载时改用完整静态模块。论文内容、文件名和主张均不进入组件请求。网速较慢时可在网络畅通处先下载 docs/offline.html，之后直接双击即可使用。

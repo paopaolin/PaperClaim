@@ -1,6 +1,7 @@
 """Bundle the supplied Kit's PDF viewer and the review UI as one offline HTML."""
 from pathlib import Path
 import base64
+import gzip
 import hashlib
 import re
 import json
@@ -36,6 +37,23 @@ def bundle():
     site.mkdir(exist_ok=True)
     (site/'offline.html').write_bytes(dest.read_bytes())
     web=re.sub(r'<script src="([a-z-]+\.js)"></script>',lambda match:inline(match,False),src)
+    chunks=site/'reader'
+    chunks.mkdir(exist_ok=True)
+    manifest=[]
+    for name in ['pdf.min.mjs','pdf.worker.min.mjs']:
+        data=(ROOT/name).read_bytes()
+        zipped=gzip.compress(data,mtime=0)
+        pieces=[]
+        for start in range(0,len(zipped),24576):
+            part=zipped[start:start+24576]
+            label=hashlib.sha256(part).hexdigest()[:20]+'.bin'
+            (chunks/label).write_bytes(part)
+            pieces.append(label)
+        manifest.append(dict(sha256=hashlib.sha256(data).hexdigest(),parts=pieces))
+    reader=read('reader.js')
+    original=reader[reader.index('async function engine()'):reader.index('async function loadFile')]
+    assert web.count(original)==1
+    web=web.replace(original,read('web-reader.js').replace('PC_ASSETS',json.dumps(manifest))+'\n')
     (site/'index.html').write_text(web,encoding='utf-8')
     for module in ['pdf.min.mjs','pdf.worker.min.mjs','PDFJS-LICENSE']:
         (site/module).write_bytes((ROOT/module).read_bytes())

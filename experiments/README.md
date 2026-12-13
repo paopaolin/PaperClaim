@@ -39,3 +39,5 @@ node tests/public.cjs /path/to/pdfs/RAG-Anything_2510.12323v1.pdf
 ## 原文与归属
 
 完整论文、第三方模型、原始人工复核表及其个人信息均未入库。表格摘录仅供核对实验。前期日志和截图中 mineru-*、legacy-*、import-* 属于已有 Kit，live.log、qwen.log、browser.log、pdfCard.png 与 verified.png 来自本次发布验证。
+
+补充冒烟测试见 [三条输出](../reports/synthetic-gguf.jsonl)。在单独的本机 GGUF 测试会话中运行 `node tests/new_document.cjs`，会生成一张全新的英文果园记录 PDF 并输入三条中文主张。实测依次得到支持、不支持、证据不足。只检查跨语言流程，不并入准确率。此测试会替换单用户服务中暂存的文档，请在空闲测试会话执行。
