@@ -11,8 +11,10 @@ async function test(){
   const url=process.argv[3]||pathToFileURL(path.resolve(__dirname,'../docs/offline.html')).href;
   const unexpected=[],errors=[];
   page.on('pageerror',e=>errors.push(e.message));
+  const allowed=[url,new URL('pdf.min.mjs',url).href,new URL('pdf.worker.min.mjs',url).href];
+  if(url==='http://127.0.0.1:8765/')allowed.push(url+'local/status');
   await page.route(/^https?:/,r=>{
-    if([url,new URL('pdf.min.mjs',url).href,new URL('pdf.worker.min.mjs',url).href].includes(r.request().url())&&r.request().method()==='GET')return r.continue();
+    if(allowed.includes(r.request().url())&&r.request().method()==='GET')return r.continue();
     unexpected.push(r.request().url());return r.abort()
   });
   await page.goto(url,{timeout:90000});page.setDefaultTimeout(process.argv[3]?150000:18000);

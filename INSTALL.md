@@ -61,3 +61,9 @@ python3 -B tests/mineru_live.py --mineru "/path/to/mineru" "/path/to/lora-v2.pdf
 `tests/mineru_browser.cjs` 针对交接包中 LoRA、Attention、QLoRA 的版本和页码。`tests/mineru_live.py` 会临时监听 8765，运行前请停止该端口上的其他 PaperClaim 进程。
 
 接口和模型的上游格式见 [MinerU 结果格式](https://opendatalab.github.io/MinerU/reference/output_files/) 与 [RAG-Anything 的 MinerU 接入](https://github.com/HKUDS/RAG-Anything#mineru-configuration)。
+
+## 发布与报告
+
+`python3 -B build.py` 同时生成本地单文件 `docs/offline.html` 和按需加载 PDF 组件的 `docs/index.html`。网页服务器需将 `.mjs` 作为 JavaScript 提供。GitHub Pages 的发布来源为 main 分支的 /docs。完整本机服务读取 offline.html，不需要访问公网。使用 `node tests/report.cjs` 可把 REPORT.md 的五个节段排成 A4 PDF，依赖 Playwright、Chromium 和中文字体。
+
+测试线上地址时，运行 `node tests/public.cjs /path/to/RAG-Anything_2510.12323v1.pdf https://paopaolin.github.io/PaperClaim/`。省略最后一个参数将改用本地离线文件。浏览器测试仅放行网站自身的页面和 PDF.js 静态资源。测试回环地址时还会放行本机服务状态查询。
