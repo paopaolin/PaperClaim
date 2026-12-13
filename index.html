@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PaperClaim · 引文核查工作台 · Research Edition 1.0</title>
+<!-- Research Edition 1.0 | adapted upload interface, PDF evidence selection and local review -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f6;color:#152c31;font:15px/1.65 system-ui,"PingFang SC",sans-serif}header,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{background:white;border-bottom:1px solid #dde4e3;padding:15px 4%}strong{font: bold 25px Georgia;letter-spacing:-1px}svg{vertical-align:middle}.push{margin-left:auto}small,.muted{color:#607377;font-size:13px}button,textarea,input{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #dbe3e3;border-radius:9px;padding:8px 14px;font-weight:550;font-size:14px}button:hover{border-color:#078578;color:#006b60}button:disabled{opacity:.5}#mode{border-radius:20px;background:#fff3da;color:#865407;font-size:12px;padding:5px 12px}main{width:93%;max-width:1440px;margin:26px auto}.doc{margin-bottom:21px}.doc b{font-size:20px}em{font-style:normal;color:#08756c;font-weight:650;letter-spacing:1px;font-size:12px}.grid{display:grid;grid-template-columns:55fr 45fr;gap:22px;align-items:start}section,article{background:white;border:1px solid #dce4e4;border-radius:17px;min-width:0;overflow:hidden;box-shadow:0 4px 10px #163d3704}section{padding:25px}.bar{padding:15px 21px;border-bottom:1px solid #e6ebea}.paper{padding:25px;background:white}.paper h3{font: bold 20px Georgia;margin:9px 0 16px}.paper img{width:100%;cursor:zoom-in}figure{margin:0;padding:20px 25px;background:#f9fbfb;border-top:1px solid #e4ebea}.strip{display:grid;grid-template-columns:115px 1fr 58px;align-items:center;gap:10px;margin-top:12px;font-size:14px}.track{height:10px;background:#e9eeee;border-radius:5px}.track i{display:block;height:100%;background:#088679;border-radius:5px}nav{background:#eef3f2;border-radius:11px;padding:4px;gap:3px}nav button{flex:1;border:none;background:none;color:#647779}nav .on{background:white;box-shadow:0 2px 4px #001b2112;color:#006b60}h1{font-size:24px;line-height:1.4;margin:22px 0 5px}p{margin:7px 0 15px}textarea,input{width:100%;padding:14px;border:1px solid #b9cdcb;border-radius:10px;background:#fbfcfc;line-height:1.8;outline-color:#008578}textarea{min-height:110px;resize:vertical;margin:16px 0 7px}.primary{background:#05796e;color:white;border:none;padding:12px;width:100%;margin:16px 0 0;font-size:15px}.primary:hover{background:#00584f;color:white}.link{border:none;padding:3px 0;background:none;color:#06786e;font-size:13px}.box{padding:16px;background:#edf7f3;border-radius:12px;margin-top:17px;white-space:pre-wrap;overflow-wrap:anywhere}.box b{font-size:17px}.bad{background:#fff1ec;color:#933e26}.gray{background:#f1f4f5}.note{font-size:13px;color:#647779;margin-top:16px}dialog{border:0;border-radius:16px;color:inherit;width:min(480px,94vw);padding:24px}dialog::backdrop{background:#0b2228aa}#zoom{width:96vw;max-width:1500px}#zoom img{width:100%;min-width:840px}#scroll{overflow:auto}#notice{color:#086c61}#previous{overflow-wrap:anywhere}#empty{padding:80px 25px;text-align:center}[hidden]{display:none!important}@media(max-width:850px){.grid{grid-template-columns:1fr}section{grid-row:1;padding:18px}header{gap:6px}header button{font-size:12px;padding:6px}strong{font-size:20px}.paper{padding:14px}h1{font-size:21px}}
+
+#home{max-width:780px;margin:7vh auto;text-align:center;padding:0 20px}#home h1{font-size:clamp(30px,4vw,44px);letter-spacing:-1px;margin:14px 0}
+#drop{display:block;width:100%;background:white;border:1.5px dashed #71aba4;padding:38px 14px;border-radius:20px;margin:30px auto 16px;box-shadow:0 14px 35px #12463d08}
+#drop:hover,#drop.over{background:#e7f5f1;border-color:teal}#drop span{display:block;font-size:20px;margin:10px}#drop small{font-weight:400}
+#sample{display:flex;align-items:center;gap:15px;text-align:left;width:100%;border-radius:14px;padding:20px}#sample small{display:block;font-weight:400}#filemsg{color:#a14527}#name{overflow-wrap:anywhere}
+#paperView{height:69vh;overflow:auto;background:#dfe5e6;padding:12px}canvas{display:block;margin:auto;box-shadow:0 2px 7px #25353430}#tools{padding:10px;gap:6px}#tools input{padding:3px;width:58px}#tools button{padding:5px 9px}#findbar{padding:0 10px 10px;gap:6px}#findbar input{padding:5px 9px;flex:1;min-width:100px}#uploadPanel{padding:14px;background:#f1f6f5;border-radius:10px;margin-top:14px;overflow-wrap:anywhere}#uploadPanel button{margin-top:8px}.primary:disabled{cursor:not-allowed}#tools a{color:teal;font-size:13px}
+</style>
+<link rel="stylesheet" href="panel.css">
+<header><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="9" fill="#05796e"/><path d="M19 25H9V8H22V14M13 13H18M13 17H16M17 21L21 25L29 16" stroke="white" stroke-width="2" fill="none"/></svg><strong>PaperClaim</strong><span id="mode" class="push"></span><button id="labLog" hidden>改进记录 <span id="labVer">v0</span></button><button id="settings">模型接口</button><button id="reset">↻ 重新开始</button></header>
+
+<input type="file" id="pick" accept=".pdf,application/pdf" hidden>
+<div id="home"><em>PAPERCLAIM　 /　论文核查助手　·　RESEARCH　01</em><h1>这句话，原论文支持吗？</h1><p>输入一句主张，找到论文原文，核对表格里的数字。</p>
+<button id="drop"><svg width="54" height="54" viewBox="0 0 54 54"><rect width="54" height="54" rx="16" fill="#e1f3ef"/><path d="M27 34V14M19 22L27 14L35 22M15 31V39H39V31" fill="none" stroke="#007a6b" stroke-width="2.5"/></svg><span>选择 PDF 或拖到这里</span><small>单篇 PDF · 本机检索与核算 · 确认后才连接模型</small></button>
+<p role="status" id="filemsg"></p><button id="sample"><em>DEMO</em><div>体验示例论文 · RAG-Anything<small>对照原表，核查数值并修订引用</small></div><b class="push">→</b></button><button id="labTry"><em>RSI</em><div>体验一次纠错<small>核对行名，测试改动，撤回不合适的策略</small></div><b class="push">→</b></button><p class="note">PDF 默认留在浏览器。语义复核与问答需另接模型。</p><button id="pcStudy" class="link">查看 60 题历史回放　↗</button>　<a href="https://github.com/paopaolin/PaperClaim#readme" rel="noopener noreferrer" target="_blank" style="color:#076d64;font-size:13px">项目与报告 ↗</a>　<button id="back" class="link" hidden>返回当前论文</button></div>
+<main hidden id="work"><div class="row doc"><b id="name">RAG-Anything</b><small id="meta">arXiv · 2510.12323v1</small><button class="push" id="replace">更换论文</button><button id="remove">关闭论文</button></div>
+<div class="grid"><article><div id="reader" hidden><div class="row" id="tools"><button id="prev">‹</button><input id="num" aria-label="页码" type="number" min="1"><small id="total"></small><button id="next">›</button><button id="minus">−</button><button id="fit">100%</button><button id="plus">＋</button><a id="original" class="push" target="_blank" rel="noopener">打开原件 ↗</a></div>
+<div class="row" id="findbar"><input id="query" placeholder="查找论文中的关键词"><button id="find">查找下一页</button><small id="hits" role="status"></small></div><div id="paperView"></div></div><div id="archive"><div class="row bar"><b>原文证据</b><small id="page"></small><button class="push" id="expand">⤢ 放大原表</button></div><div id="empty" hidden></div>
+<div id="source"><div class="paper"><em>TABLE 2</em><h3>Accuracy (%) on DocBench Dataset</h3><div id="pcSheet"><img id="pic" alt="DocBench 论文原表"><i id="markA" hidden></i><i id="markB" hidden></i></div><small>原表截图　·　查看最右侧 Overall 列</small></div>
+<figure><div class="row"><b>Overall 准确率</b><small class="push">据原表整理 · 0–100%</small></div><div id="chart"></div></figure></div></div></article>
+<section><nav><button id="verify">核查表述</button><button id="ask">问论文</button></nav>
+<h1 id="title"></h1><div class="muted" id="sub"></div><div id="previous" class="note" hidden></div>
+<div id="labManual" hidden>
+<div class="pcLine"><b>本地表格核算</b><button id="manualBtn" class="link">手动录入</button></div>
+<div id="manualLabel" class="muted"></div>
+<div class="pcLine"><button id="scan" type="button">识别并选择表格</button><button class="link" id="route" hidden>切换到模型核查</button></div>
+<div class="pcLine mineruTools"><button id="runMineru" type="button" hidden>用本机 MinerU 解析</button><button id="importMineru" class="link" type="button">导入 MinerU JSON</button></div>
+<input id="mineruFile" type="file" accept=".json,application/json" hidden>
+<div id="scanStatus" class="pcSmall" role="status"></div>
+<div id="boundRows" hidden><div class="pairRows"><label>目标行<select id="targetRow"></select></label><label>基准行<select id="baseRow"></select></label></div>
+<button id="fillClaim" class="link">按这两行填入示例</button></div>
+</div>
+<div id="uploadPanel" hidden><div id="uploadState" role="status"></div><button id="upload"></button></div><textarea id="draft" maxlength="1800" aria-label="输入待核查表述或问题" rows="3"></textarea>
+<div class="row" id="samples"><small>试用样例</small><button class="link" id="first">数值比较</button><button class="link" id="third">缺失比较对象</button><button class="link" id="labSample">名称不一致</button></div>
+<button class="primary" id="send"></button><div id="result" aria-live="polite"></div><div class="note" id="notice" role="status"></div></section></div></main>
+<dialog id="zoom"><div class="row"><b>第 8 页 · Table 2</b><button id="scale" class="push">放大 2×</button><button onclick="this.closest('dialog').close()">关闭</button></div><div id="scroll"><img id="big" alt="原表放大"></div></dialog>
+<dialog id="config"><b>模型接口</b><p class="muted">填写团队服务的基础地址，自动追加 /verify 或 /ask。选择本地论文后，确认上传将调用 /documents。请勿填写密钥。</p><input id="url" aria-label="服务基础地址" placeholder="http://127.0.0.1:8000/v1"><p id="warning"></p><button class="primary" id="connect">切换至接口模式</button><div class="row"><button id="offline">返回本地核查</button><button class="push" onclick="this.closest('dialog').close()">取消</button></div><p class="note">更换服务需重新上传。配置仅本次页面有效。</p></dialog>
+<dialog id="lab" aria-labelledby="labTitle"><div class="row labHead"><em id="labKicker">PAPERCLAIM　/　RSI</em><button class="push" id="labClose" aria-label="关闭面板">×</button></div>
+<h1 id="labTitle"></h1><div id="labBody"></div><div role="status" id="labMsg"></div></dialog>
+<dialog id="register" aria-labelledby="regTitle">
+<div class="row labHead"><em id="regPage"></em><button id="regClose" class="push" aria-label="取消录入">×</button></div>
+<h1 id="regTitle">选两行，核对一个指标</h1>
+<p class="muted">对照原表，手动填入同一列的两项百分数。这里只验证你录入的数据和算式，仍需确认原文。此操作不会上传文档。</p>
+<form id="regForm">
+<div class="pair"><label>指标列<input name="metric" required maxlength="36" placeholder="如 Overall"></label><label>表号<input required name="table" type="number" min="1" max="999" step="1" value="1"></label></div>
+<div class="pair"><label>目标行<input required name="rowa" placeholder="如 RAGAnything" maxlength="50"></label><label>百分数（%）<input required name="xa" inputmode="decimal" placeholder="63.4"></label></div>
+<div class="pair"><label>基准行<input required name="rowb" placeholder="如 LightRAG" maxlength="50"></label><label>百分数（%）<input required name="xb" inputmode="decimal" placeholder="58.4"></label></div>
+<label class="checked"><input id="regCheck" type="checkbox" required> 已对照本页确认表号、行列、单位和数值</label>
+<div id="regMsg" role="status" class="warnText"></div><button class="primary" type="submit">在本页核查　→</button></form></dialog>
+<input type="file" id="recipe" accept=".json,application/json" hidden>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="tables.js"></script>
+<script src="mineru-tables.js"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+<script src="verify.js"></script>
+<script src="reader.js"></script>
+<script src="ui.js"></script>
+<script src="workspace.js"></script>
+<script src="mineru-workspace.js"></script>
+<script src="study-data.js"></script>
+<script src="history.js"></script>
+<script>reset();home();initBridge();</script></html>

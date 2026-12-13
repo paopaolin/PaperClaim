@@ -1,0 +1,14 @@
+{
+  "table": 2,
+  "page": 8,
+  "dataset": "DocBench",
+  "values": {
+    "GPT-4o-mini": "51.2",
+    "LightRAG": "58.4",
+    "MMGraphRAG": "61.0",
+    "RAGAnything": "63.4"
+  },
+  "metric": "Overall",
+  "source": "RAG-Anything · 2510.12323v1",
+  "image_hash": "fad7ac5f16b261c626ae171ae63e90965975630fc397694372146670d22729b7"
+}

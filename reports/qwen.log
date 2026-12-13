@@ -1,0 +1,15 @@
+本机 GGUF，论文摘录仅由本机处理
+127.0.0.1 - - [13/Dec/2026 17:10:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 17:10:52] "GET /local/status HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 17:10:53] "POST /local/documents HTTP/1.1" 200 -
+HTTP documents 200 170 ms
+127.0.0.1 - - [13/Dec/2026 17:11:05] "POST /local/verify HTTP/1.1" 200 -
+HTTP verify 200 12821 ms
+Full PDF model route {"status":"证据不足","page":8,"reason":"涉及表格或数值，模型只定位了原文。请绑定表格和指标后按单元格核算。","suggestion":{"status":"支持","reason":"证据显示 RAGAnything 整体准确率为 61.4，LightRAG 为 53.8，差值 7.6 个百分点，超过 6 个百分点。"}}
+127.0.0.1 - - [13/Dec/2026 17:11:07] "POST /local/link HTTP/1.1" 200 -
+HTTP link 200 1515 ms
+Full PDF model row id 4
+127.0.0.1 - - [13/Dec/2026 17:11:07] "POST /local/forget HTTP/1.1" 200 -
+HTTP forget 200 47 ms
+PASS GGUF loopback, PDF upload, verify, local recompute, row hint, explicit apply, forget, no external page requests
+PASS local adapter released the document

@@ -1,0 +1,5 @@
+127.0.0.1 - - [13/Dec/2026 11:22:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 11:22:18] "GET /local/status HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 11:22:31] "POST /local/mineru HTTP/1.1" 200 -
+PASS external MinerU process, 12171 ms
+PASS fresh LoRA p23 Table 16, printed cells match, +2.2 pp, 3 marks; no external page requests

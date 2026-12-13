@@ -1,0 +1,9 @@
+{
+ "RAG-Anything_2510.12323v1.pdf":["raganything","2510.12323v1"],
+ "attention-v7.pdf":["attention","1706.03762v7"],
+ "bert.pdf":["bert","1810.04805v2"],
+ "dpo.pdf":["dpo","2305.18290v3"],
+ "lora-v2.pdf":["lora","2106.09685v2"],
+ "qlora-v1.pdf":["qlora","2305.14314v1"],
+ "rag.pdf":["rag","2005.11401v4"]
+}

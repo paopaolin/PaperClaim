@@ -1,0 +1,15 @@
+PASS offline score controls and strategy metrics
+PASS original case, revision, image, QA, missing row, failed binding, cancel, two rounds, version guard, issue, export, undo
+PASS local PDF render, hand-entered fixture values, local patch and sample isolation
+Tables detected [
+  '第 8 页 · Table 2　Accuracy (%) on DocBench Dataset. Perfo',
+  '第 8 页 · Table 3　Accuracy (%) on MMLongBench across diff',
+  '第 9 页 · Table 4　Ablation study results on DocBench. The'
+]
+Tables detected [
+  '第 8 页 · Table 2　Accuracy (%) on DocBench Dataset. Perfo',
+  '第 8 页 · Table 3　Accuracy (%) on MMLongBench across diff',
+  '第 9 页 · Table 4　Ablation study results on DocBench. The'
+]
+PASS real PDF, 2 tables, 3 highlights, direction, local repair, export/reimport, scope isolation
+PASS 390 px, no horizontal overflow, no page errors and no HTTP(S) requests

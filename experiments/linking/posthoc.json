@@ -1,0 +1,56 @@
+{
+  "blocked": {
+    "D06": [
+      {
+        "opposite": "RoBERTa-large",
+        "side": "target",
+        "stems": [
+          "roberta"
+        ]
+      }
+    ]
+  },
+  "diff": {
+    "broken": [],
+    "fixed": [],
+    "new_false_support": []
+  },
+  "post_hoc": true,
+  "summary": {
+    "answerable_abstained": 8,
+    "answered": 39,
+    "calls": 14,
+    "evidence": 37,
+    "evidence_n": 47,
+    "false_ids": [],
+    "false_support": 0,
+    "guard_codes": {
+      "abstain": 16,
+      "missing_cell": 4,
+      "review_role": 1,
+      "verified": 39
+    },
+    "joint": 50,
+    "joint_miss_ids": [
+      "B03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D18",
+      "D20",
+      "J02",
+      "J04",
+      "J05"
+    ],
+    "mean_s": 3.4551875493333153,
+    "model_codes": {},
+    "n": 60,
+    "non_support_n": 33,
+    "p50_s": 0.0005798539999999977,
+    "p95_s": 15.436233042000524,
+    "raw_link": 37,
+    "raw_table": 39,
+    "verdict": 51
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "prediction": "支持",
+  "evidence": {
+    "table_id": "rag_t5",
+    "target": "Gold",
+    "baseline": "BART",
+    "metric": "MSMARCO",
+    "target_value": "89.6",
+    "baseline_value": "70.7",
+    "value": "18.9",
+    "threshold": null,
+    "operation": "order",
+    "direction": "gt"
+  },
+  "action": "REPAIR",
+  "accept_score": 0.03778281743008989,
+  "threshold": 0.9517689385624775,
+  "seconds": 6.720853583887219,
+  "model_error": null
+}

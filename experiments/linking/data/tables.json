@@ -1,0 +1,183 @@
+[
+  {
+    "id": "de1", "paper": "deberta", "table": 1, "source": "https://arxiv.org/pdf/2006.03654#page=6",
+    "context": "GLUE development set, aggregate and classification tasks", "hints": ["GLUE", "CoLA", "SST-2", "RTE"],
+    "columns": [
+      ["CoLA", "Matthews correlation", ["CoLA", "Matthews"]],
+      ["MNLI-m", "matched accuracy", ["MNLI-m", "MNLI matched", "同域 MNLI", "MNLI 同域"]],
+      ["SST-2", "sentiment accuracy", ["SST-2", "情感二分类"]],
+      ["RTE", "entailment accuracy", ["RTE"]],
+      ["GLUE Avg", "aggregate GLUE development score", ["GLUE 平均", "GLUE 均分", "GLUE 平均分", "GLUE 总均分"]]
+    ],
+    "rows": [
+      ["BERT-large", "original large BERT", ["BERTlarge"], [60.6,86.6,93.2,70.4,84.05]],
+      ["RoBERTa-large", "large RoBERTa, robust BERT optimization", ["RoBERTalarge"], [68.0,90.2,96.4,86.6,88.82]],
+      ["XLNet-large", "large permutation language-model baseline", ["XLNetlarge"], [69.0,90.8,97.0,85.9,89.15]],
+      ["ELECTRA-large", "large replaced-token detection model", ["ELECTRAlarge"], [69.1,90.9,96.9,88.0,89.46]],
+      ["DeBERTa-large", "authors' large disentangled-attention model", ["DeBERTalarge", "本文的大号 DeBERTa"], [70.5,91.1,96.8,88.3,90.00]]
+    ]
+  },
+  {
+    "id": "de2", "paper": "deberta", "table": 2, "source": "https://arxiv.org/pdf/2006.03654#page=7",
+    "context": "development set for NLI, reading comprehension and NER, F1 and EM distinguished", "hints": ["SQuAD", "RACE", "ReCoRD", "CoNLL", "阅读理解"],
+    "columns": [
+      ["MNLI-m", "MNLI matched accuracy", ["MNLI-m", "MNLI matched", "同域 MNLI", "MNLI 同域"]],
+      ["SQuAD v1.1 F1", "SQuAD version 1.1 token F1", ["SQuAD v1.1 F1", "SQuAD 1.1 F1", "SQuAD 1.1 的 F1"]],
+      ["SQuAD v2.0 F1", "SQuAD version 2.0 token F1", ["SQuAD v2.0 F1", "SQuAD 2.0 F1", "SQuAD 2.0 的 F1"]],
+      ["SQuAD v2.0 EM", "SQuAD version 2.0 exact match", ["SQuAD v2.0 EM", "SQuAD 2.0 EM", "SQuAD 2.0 的 EM", "SQuAD 2.0 精确匹配"]],
+      ["RACE", "reading comprehension accuracy", ["RACE"]],
+      ["ReCoRD F1", "ReCoRD F1", ["ReCoRD F1", "ReCoRD 的 F1"]],
+      ["NER F1", "CoNLL 2003 named entity recognition", ["NER F1", "CoNLL NER F1"]]
+    ],
+    "rows": [
+      ["BERT-large", "original large BERT", ["BERTlarge"], [86.6,90.9,81.8,79.0,72.0,null,92.8]],
+      ["ALBERT-large", "ALBERT large, smaller than its xxlarge version", ["ALBERTlarge"], [86.5,91.8,84.9,81.8,75.2,null,null]],
+      ["RoBERTa-large", "large RoBERTa, robust BERT optimization", ["RoBERTalarge"], [90.2,94.6,89.4,86.5,83.2,90.6,93.4]],
+      ["XLNet-large", "large permutation language-model baseline", ["XLNetlarge"], [90.8,95.1,90.6,87.9,85.4,null,null]],
+      ["Megatron-336M", "336 million parameters", ["Megatron336M"], [89.7,94.2,88.1,84.8,83.0,null,null]],
+      ["DeBERTa-large", "authors' large disentangled-attention model", ["DeBERTalarge", "本文的大号 DeBERTa"], [91.1,95.5,90.7,88.0,86.8,91.4,93.8]],
+      ["ALBERT-xxlarge", "extra extra large ALBERT", ["ALBERTxxlarge"], [90.8,94.8,90.2,87.4,86.5,null,null]],
+      ["Megatron-1.3B", "1.3 billion parameters", ["Megatron1.3B"], [90.9,94.9,90.2,87.1,87.3,null,null]],
+      ["Megatron-3.9B", "3.9 billion parameters", ["Megatron3.9B"], [91.4,95.5,91.2,88.5,89.5,null,null]]
+    ]
+  },
+  {
+    "id": "jc1", "paper": "jina_colbert", "table": 1, "source": "https://aclanthology.org/2024.mrl-1.11.pdf#page=5",
+    "context": "BEIR test set, metric nDCG@10, original abbreviated columns", "hints": ["BEIR", "NFCorpus", "TREC-COVID", "ArguAna", "HotpotQA", "SciFact", "Natural Questions"],
+    "columns": [
+      ["BEIR avg", "aggregate nDCG@10", ["BEIR 均分", "BEIR 平均", "BEIR 总均分"]],
+      ["nf", "NFCorpus nDCG@10", ["NFCorpus"]],
+      ["tc", "TREC-COVID nDCG@10", ["TREC-COVID", "TREC COVID"]],
+      ["ar", "ArguAna argument retrieval nDCG@10", ["ArguAna", "反论点检索"]],
+      ["sf", "SciFact scientific fact checking nDCG@10", ["SciFact", "科学事实核查子集"]],
+      ["hp", "HotpotQA nDCG@10", ["HotpotQA"]],
+      ["nq", "Natural Questions nDCG@10", ["Natural Questions", "NQ"]]
+    ],
+    "rows": [
+      ["BM25", "lexical retrieval baseline", ["BM-25"], [44.0,32.5,65.6,31.5,66.5,60.3,32.9]],
+      ["ColBERTv2", "Santhanam et al. original ColBERT v2; not Jina", ["ColBERT-v2"], [49.6,33.7,72.6,46.5,68.9,67.5,52.4]],
+      ["answerai-v1", "answerai-colbert-small-v1 baseline", ["answerai-colbert-small-v1"], [55.7,37.3,84.6,50.1,74.8,76.1,59.1]],
+      ["Ours", "Jina-ColBERT-v2, authors' multilingual late-interaction retriever", ["Jina-ColBERT-v2"], [53.1,34.6,83.4,36.6,67.8,76.6,64.0]]
+    ]
+  },
+  {
+    "id": "jc2", "paper": "jina_colbert", "table": 2, "source": "https://aclanthology.org/2024.mrl-1.11.pdf#page=5",
+    "context": "LoTTE search test, Success@5 across topical subsets", "hints": ["LoTTE", "Success@5", "生活类", "科技类", "写作类"],
+    "columns": [
+      ["LoTTE avg", "average Success@5", ["LoTTE 均分", "LoTTE 平均", "LoTTE 平均 Success@5"]],
+      ["Life.", "lifestyle", ["LoTTE 生活类", "生活类"]],
+      ["Wri.", "writing", ["LoTTE 写作类", "写作类"]],
+      ["Sci.", "science", ["LoTTE 科学类", "科学类"]],
+      ["Tech.", "technology", ["LoTTE 科技类", "科技类"]]
+    ],
+    "rows": [
+      ["BM25", "lexical retrieval baseline", ["BM-25"], [67.8,80.2,74.7,53.6,61.9]],
+      ["ColBERTv2", "Santhanam et al. original ColBERT v2; not Jina", ["ColBERT-v2"], [72.0,84.7,80.1,56.7,66.1]],
+      ["Ours", "Jina-ColBERT-v2, authors' multilingual late-interaction retriever", ["Jina-ColBERT-v2"], [76.4,87.0,83.8,60.5,73.0]]
+    ]
+  },
+  {
+    "id": "jc3", "paper": "jina_colbert", "table": 3, "source": "https://aclanthology.org/2024.mrl-1.11.pdf#page=6",
+    "context": "MIRACL development set, multilingual nDCG@10 across languages", "hints": ["MIRACL", "中文检索", "德语检索", "孟加拉语", "开发集"],
+    "columns": [
+      ["MIRACL avg", "average multilingual retrieval nDCG@10", ["MIRACL 均分", "MIRACL 平均", "MIRACL 开发集平均"]],
+      ["zh", "Chinese", ["MIRACL 中文", "MIRACL 中文切片", "中文检索"]],
+      ["de", "German", ["MIRACL 德语", "MIRACL 德语切片", "德语检索"]],
+      ["ar", "Arabic language (not ArguAna)", ["MIRACL 阿语", "MIRACL 阿拉伯语"]],
+      ["bn", "Bengali", ["MIRACL 孟加拉语"]],
+      ["ja", "Japanese", ["MIRACL 日语"]]
+    ],
+    "rows": [
+      ["BM25", "lexical retrieval baseline", ["BM-25"], [38.5,18.0,22.6,48.1,50.8,36.9]],
+      ["mDPR-ZS", "mDPR zero-shot", ["零样本 mDPR", "mDPR-ZeroShot"], [41.8,51.2,49.0,49.9,44.3,43.9]],
+      ["mDPR-FT", "mDPR fine-tuned, dash denotes unreported", ["微调 mDPR", "mDPR-FineTuned"], [62.7,65.0,null,72.5,68.4,64.2]],
+      ["Ours", "Jina-ColBERT-v2, authors' multilingual late-interaction retriever", ["Jina-ColBERT-v2"], [62.3,52.3,50.4,75.3,75.0,63.2]]
+    ]
+  },
+  {
+    "id": "bg2", "paper": "bge_m3", "table": 2, "source": "https://arxiv.org/pdf/2402.03216#page=7",
+    "context": "MKQA cross-lingual retrieval, Recall@100, locales for queries", "hints": ["MKQA", "Recall@100", "跨语言找英文", "zh cn", "zh hk", "zh tw"],
+    "columns": [
+      ["MKQA Avg", "average Recall@100", ["MKQA 平均", "MKQA 均分", "MKQA 平均召回"]],
+      ["zh cn", "mainland China Chinese query locale", ["MKQA 中国大陆中文", "MKQA 简体中文", "zh cn", "zh-CN"]],
+      ["zh hk", "Hong Kong Chinese query locale", ["MKQA 香港中文", "zh hk", "zh-HK"]],
+      ["zh tw", "Taiwan Chinese query locale", ["MKQA 台湾中文", "zh tw", "zh-TW"]],
+      ["ja", "Japanese", ["MKQA 日语"]],
+      ["de", "German", ["MKQA 德语"]],
+      ["km", "Khmer", ["MKQA 高棉语"]]
+    ],
+    "rows": [
+      ["BM25", "lexical baseline", ["BM-25"], [39.9,31.0,35.0,33.5,24.5,35.4,27.8]],
+      ["mDPR", "multilingual DPR", ["m-DPR"], [60.6,63.7,62.8,64.0,60.3,65.8,29.5]],
+      ["mContriever", "multilingual Contriever", [], [67.9,68.1,68.0,67.9,64.8,71.7,26.8]],
+      ["mE5large", "multilingual E5 large", ["mE5-large","mE5 large"], [70.9,56.6,58.1,58.1,71.5,76.9,28.1]],
+      ["E5mistral-7b", "E5 built on Mistral 7B", ["E5-Mistral-7B"], [70.1,69.3,65.1,65.8,65.1,77.0,34.3]],
+      ["OpenAI-3", "OpenAI third-generation embedding baseline", [], [69.5,70.7,69.6,69.7,71.9,73.6,33.9]],
+      ["Dense", "M3 dense retrieval only; single-vector", ["M3 Dense", "M3 稠密"], [75.1,74.6,73.8,73.5,75.0,76.2,68.6]],
+      ["Sparse", "M3 sparse retrieval only; lexical weights", ["M3 Sparse", "M3 稀疏"], [45.3,35.4,39.8,37.7,31.3,43.3,30.1]],
+      ["Multi-vec", "M3 multi-vector retrieval only", ["M3 Multi-vec", "M3 多向量"], [75.3,74.9,74.1,73.5,75.1,76.3,69.1]],
+      ["Dense+Sparse", "M3 fusion of dense and sparse, without multi-vector", ["M3 Dense+Sparse", "M3 稠密+稀疏"], [75.3,74.7,74.0,73.6,75.0,76.4,68.8]],
+      ["All", "M3 fusion of all three including multi-vector", ["M3 All", "M3 三路融合"], [75.5,75.0,74.3,73.6,75.2,76.3,69.2]]
+    ]
+  },
+  {
+    "id": "bg3", "paper": "bge_m3", "table": 3, "source": "https://arxiv.org/pdf/2402.03216#page=8",
+    "context": "MLDR multilingual long-document test set, nDCG@10, includes removal of long training documents", "hints": ["MLDR", "长文档检索", "长文检索", "多语长文"],
+    "columns": [
+      ["MLDR Avg", "average long-document test nDCG@10", ["MLDR 均分", "MLDR 平均", "长文测试均分"]],
+      ["en", "English long documents", ["MLDR 英文", "MLDR 英语", "英文长文"]],
+      ["zh", "Chinese long documents", ["MLDR 中文", "中文长文"]],
+      ["ja", "Japanese long documents", ["MLDR 日语", "日语长文"]],
+      ["de", "German long documents", ["MLDR 德语", "德语长文"]],
+      ["ar", "Arabic long documents", ["MLDR 阿语", "MLDR 阿拉伯语"]]
+    ],
+    "rows": [
+      ["BM25", "lexical baseline", ["BM-25"], [53.6,57.0,34.6,36.2,52.6,45.1]],
+      ["mDPR", "multilingual DPR", ["m-DPR"], [23.5,23.9,9.5,23.7,17.1,15.6]],
+      ["mContriever", "multilingual Contriever", [], [31.0,28.7,15.3,27.3,24.2,25.4]],
+      ["mE5large", "multilingual E5 large", ["mE5-large","mE5 large"], [34.2,33.0,13.2,29.9,26.9,33.0]],
+      ["E5mistral-7b", "E5 built on Mistral 7B", ["E5-Mistral-7B"], [42.6,43.3,16.8,41.6,40.6,29.6]],
+      ["text-embedding-ada-002", "OpenAI ada v2 embedding", ["ada-002"], [32.5,38.7,11.2,28.6,34.4,16.3]],
+      ["jina-embeddings-v2-base-en", "Jina English-only v2 base embedding", [], [null,37.0,null,null,null,null]],
+      ["Dense", "M3 dense retrieval only, trained with long documents", ["M3 Dense", "M3 稠密"], [52.5,48.9,26.0,50.9,46.1,47.6]],
+      ["Sparse", "M3 sparse retrieval only", ["M3 Sparse", "M3 稀疏"], [62.2,62.1,40.5,53.9,53.0,58.7]],
+      ["Multi-vec", "M3 multi-vector retrieval only", ["M3 Multi-vec", "M3 多向量"], [57.6,55.8,32.7,52.8,50.4,56.6]],
+      ["Dense+Sparse", "M3 dense and sparse fusion without multi-vector", ["M3 Dense+Sparse", "M3 稠密+稀疏"], [64.8,64.2,42.0,58.5,56.4,63.0]],
+      ["All", "M3 full combination of all three retrieval modes", ["M3 All", "M3 三路融合"], [65.0,63.8,40.0,60.1,57.9,64.7]],
+      ["Dense-w.o.long", "dense after removing long documents during fine-tuning", ["M3 Dense-w.o.long"], [41.2,37.5,16.5,41.7,35.2,35.4]],
+      ["Dense-w.o.long (MCLS)", "same removal ablation with MCLS multi-CLS pooling", ["M3 Dense-w.o.long (MCLS)"], [45.0,41.2,18.2,43.4,43.3,37.9]]
+    ]
+  },
+  {
+    "id": "me4", "paper": "me5_dev", "table": 4, "source": "https://arxiv.org/pdf/2402.05672#page=2",
+    "context": "MIRACL multilingual retrieval dev, macro average across 16 languages", "hints": ["MIRACL", "nDCG@10", "R@100", "Recall@100", "多语检索"],
+    "columns": [
+      ["nDCG@10", "ranking quality in first ten", ["nDCG@10"]],
+      ["R@100", "recall at 100", ["R@100", "Recall@100", "前百召回"]]
+    ],
+    "rows": [
+      ["BM25", "lexical baseline", ["BM-25"], [39.3,78.7]],
+      ["mDPR", "multilingual DPR", [], [41.5,78.8]],
+      ["mE5small", "multilingual E5 small", ["mE5-small"], [60.8,92.4]],
+      ["mE5base", "multilingual E5 base", ["mE5-base"], [62.3,93.1]],
+      ["mE5large", "multilingual E5 large without instruction tuning", ["mE5-large"], [66.5,94.3]],
+      ["mE5large-instruct", "instruction-tuned multilingual E5 large", ["mE5-large-instruct"], [65.7,94.6]]
+    ]
+  },
+  {
+    "id": "me5", "paper": "me5_dev", "table": 5, "source": "https://arxiv.org/pdf/2402.05672#page=2",
+    "context": "parallel sentence mining, BUCC 2018 and Tatoeba", "hints": ["BUCC", "Tatoeba", "双语句对挖掘"],
+    "columns": [
+      ["BUCC 2018", "four languages", ["BUCC", "BUCC 2018"]],
+      ["Tatoeba", "112 languages", ["Tatoeba"]]
+    ],
+    "rows": [
+      ["mContriever-msmarco", "mContriever MS MARCO checkpoint", [], [93.7,37.7]],
+      ["LaBSE", "Language-agnostic BERT Sentence Embedding", [], [98.8,81.1]],
+      ["mE5small", "multilingual E5 small", ["mE5-small"], [93.2,64.2]],
+      ["mE5base", "multilingual E5 base", ["mE5-base"], [98.1,68.1]],
+      ["mE5large", "multilingual E5 large without instruction tuning", ["mE5-large"], [98.6,75.7]],
+      ["mE5large-instruct", "instruction-tuned multilingual E5 large", ["mE5-large-instruct"], [99.0,83.8]]
+    ]
+  }
+]

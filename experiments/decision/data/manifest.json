@@ -1,0 +1,44 @@
+{
+  "seed": 20261206,
+  "table_file_sha256": "17afb0cc52cef37fe394ccf2d69045af7e957996e956c4de01916e507245c42c",
+  "label_source": "automatically_computed_from_curated_table",
+  "paper_splits": {
+    "train": [
+      "raganything",
+      "attention",
+      "lora",
+      "bert"
+    ],
+    "dev": [
+      "dpo"
+    ],
+    "test": [
+      "rag",
+      "qlora"
+    ]
+  },
+  "cases_per_paper": 36,
+  "variants_per_base": 2,
+  "base_claims": 126,
+  "claims": 252,
+  "rows_by_split": {
+    "train": 144,
+    "dev": 36,
+    "test": 72
+  },
+  "rows_by_operation": {
+    "order": 70,
+    "absolute": 60,
+    "threshold_ge": 26,
+    "relative": 66,
+    "delta_pp": 30
+  },
+  "rows_by_label": {
+    "支持": 84,
+    "不支持": 84,
+    "证据不足": 84
+  },
+  "missing_evidence": "one unseen method with an authentic near-neighbor",
+  "validation": "separate pattern parser recovers roles, operation, direction, threshold, and unit for both renderings; exact table-derived evidence and automatic labels checked",
+  "scope": "curated numeric tables in the preceding handoff; no human review or claim of unseen pretraining papers"
+}

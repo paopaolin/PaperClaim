@@ -1,0 +1,53 @@
+const assert=require('node:assert/strict');
+const lab=require('../engine.js'),doc=require('../sample.json');
+const s=lab.create(doc);
+const first='Table 2 中 RAG-Anything 的 DocBench Overall 准确率比 LightRAG 至少高 5 个百分点。';
+const next='RAGAnything 比 Light RAG 相对至少增长 8%。';
+let n=0;
+const check=(str,want,S=s)=>{assert.equal(lab.verify(S,str).status,want,str);n++};
+check(first,'证据不足');
+check('RAGAnything 比 LightRAG 至少高 5 个百分点','支持');
+check('RAGAnything 比 LightRAG 至少高 5.0001 个百分点','不支持');
+check('LightRAG 比 RAGAnything 至少低 5 个百分点','支持');
+check('LightRAG 比 RAGAnything 至少高 5 个百分点','不支持');
+check('LightRAG 比 RAGAnything 相对至少下降 8%','不支持');
+check('RAGAnything 比 LightRAG 相对至少增长 8.56%','支持');
+check('RAGAnything 比 LightRAG 相对至少增长 8.57%','不支持');
+check('RAGAnything 比 LightRAG 至少高 5%','证据不足');
+check('RAGAnything 比 RAGAnything 更高','证据不足');
+check('RAGAnything 比 LightRAG 至少高 5 个百分点 且方差更小','证据不足');
+check('Table 3 中 RAGAnything 比 LightRAG 更高','证据不足');
+check('RAGAnything 的 DocBench Aca. 准确率比 LightRAG 更高','证据不足');
+check('LightRAG 比 __proto__ 更高','证据不足');
+const z=lab.create({...doc,values:{A:'0',B:'5'}});
+check('B 比 A 相对至少增长 5%','证据不足',z);
+assert.throws(()=>lab.create({...doc,values:{A:'1',B:'-1'}}));n++;
+assert.throws(()=>lab.create({...doc,values:{'A-B':'10',AB:'20'}}));n++;
+assert.throws(()=>lab.experiment(s,first,'LightRAG'));n++;
+const p=lab.experiment(s,first,'RAGAnything');
+assert.deepEqual(p.trials.map(x=>[x.n,x.fixed.length,x.broken.length,x.falseSupport.length]),[[38,3,0,0],[38,15,4,4],[38,15,0,0]]);n++;
+check(first,'证据不足'); // a proposal does not publish itself
+assert.equal(p.win.kind,'format');n++;
+lab.adopt(s,p);
+assert.throws(()=>lab.adopt(s,p));n++;
+check(first,'支持');
+check('RAG ANYTHING 比 LightRAG 更高','支持');
+check('RAG-Anything-v2 比 LightRAG 更高','证据不足');
+check('RAG-Anything Plus 比 LightRAG 更高','证据不足');
+assert.throws(()=>lab.experiment(s,'RAG-Anything-v2 比 LightRAG 更高','RAGAnything'));n++;
+check(next,'证据不足');
+const p2=lab.experiment(s,next,'LightRAG');
+assert.deepEqual(p2.trials.map(x=>[x.kind,x.n,x.after]),[['format',56,56]]);n++;
+// Full fixed search and a hand-chosen format-first order are separate controls.
+const control={...s,plan:p.rank};
+const fixed=lab.experiment(control,next,'LightRAG');
+assert.equal(fixed.trials.length,3);assert.equal(fixed.win.kind,p2.win.kind);n++;
+const fast={...s,plan:['format','literal','prefix']};
+assert.equal(lab.experiment(fast,next,'LightRAG').trials.length,1);n++;
+lab.adopt(s,p2);check(next,'支持');
+check(first,'证据不足',lab.create(doc)); // no cross-document writes
+lab.undo(s);check(first,'支持');check(next,'证据不足');
+lab.undo(s);check(first,'证据不足');assert.deepEqual(s.plan,p.rank);n++;
+assert.equal(s.history.length,2);n++;
+console.log(n+' checks passed. Trigger 1: 3 attempts, 23/38 -> 38/38. Trigger 2: 1 attempt, 56/56. Fixed format-first also needs 1.');
+

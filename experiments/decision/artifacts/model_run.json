@@ -1,0 +1,15 @@
+{
+  "model": "Qwen3.5 9B Q4_K_M",
+  "model_sha256": "02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d",
+  "model_runtime": "llama-cpp-python 0.3.38",
+  "system": "macOS-15.5-arm64-arm-64bit",
+  "accelerator": "Apple Metal",
+  "gpu_layers": -1,
+  "context_tokens": 2048,
+  "max_output_tokens": 64,
+  "temperature": 0,
+  "seed": 20261206,
+  "evidence_input": "given curated table, model sees claim and row/column labels without cell values",
+  "scope": "one new generation per eligible dev and test claim",
+  "data_source": "curated tables copied from v2. No original workspace changes."
+}

@@ -1,0 +1,1294 @@
+[
+ {
+  "table_id": "raganything_t2",
+  "paper": "raganything",
+  "paper_title": "RAG-Anything",
+  "table_no": "Table 2",
+  "dataset": "DocBench",
+  "caption": "Accuracy (%) on DocBench Dataset. Performance results with best scores highlighted in dark gray.",
+  "page": 8,
+  "unit": "%",
+  "metrics": [
+   "Aca.",
+   "Fin.",
+   "Gov.",
+   "Law.",
+   "News",
+   "Txt.",
+   "Mm.",
+   "Una.",
+   "Overall"
+  ],
+  "comparison_metrics": [
+   "Overall",
+   "Aca.",
+   "Mm.",
+   "Txt."
+  ],
+  "methods": [
+   "GPT-4o-mini",
+   "LightRAG",
+   "MMGraphRAG",
+   "RAGAnything"
+  ],
+  "method_display": {},
+  "metric_display": {},
+  "values": {
+   "GPT-4o-mini": {
+    "Aca.": 40.3,
+    "Fin.": 46.9,
+    "Gov.": 60.3,
+    "Law.": 59.2,
+    "News": 61.0,
+    "Txt.": 61.0,
+    "Mm.": 43.8,
+    "Una.": 49.6,
+    "Overall": 51.2
+   },
+   "LightRAG": {
+    "Aca.": 53.8,
+    "Fin.": 56.2,
+    "Gov.": 59.5,
+    "Law.": 61.8,
+    "News": 65.7,
+    "Txt.": 85.0,
+    "Mm.": 59.7,
+    "Una.": 46.8,
+    "Overall": 58.4
+   },
+   "MMGraphRAG": {
+    "Aca.": 64.3,
+    "Fin.": 52.8,
+    "Gov.": 64.9,
+    "Law.": 40.0,
+    "News": 61.5,
+    "Txt.": 67.6,
+    "Mm.": 66.0,
+    "Una.": 60.5,
+    "Overall": 61.0
+   },
+   "RAGAnything": {
+    "Aca.": 61.4,
+    "Fin.": 67.0,
+    "Gov.": 61.5,
+    "Law.": 60.2,
+    "News": 66.3,
+    "Txt.": 85.0,
+    "Mm.": 76.3,
+    "Una.": 46.0,
+    "Overall": 63.4
+   }
+  },
+  "raw": {
+   "GPT-4o-mini": {
+    "Aca.": "40.3",
+    "Fin.": "46.9",
+    "Gov.": "60.3",
+    "Law.": "59.2",
+    "News": "61.0",
+    "Txt.": "61.0",
+    "Mm.": "43.8",
+    "Una.": "49.6",
+    "Overall": "51.2"
+   },
+   "LightRAG": {
+    "Aca.": "53.8",
+    "Fin.": "56.2",
+    "Gov.": "59.5",
+    "Law.": "61.8",
+    "News": "65.7",
+    "Txt.": "85.0",
+    "Mm.": "59.7",
+    "Una.": "46.8",
+    "Overall": "58.4"
+   },
+   "MMGraphRAG": {
+    "Aca.": "64.3",
+    "Fin.": "52.8",
+    "Gov.": "64.9",
+    "Law.": "40.0",
+    "News": "61.5",
+    "Txt.": "67.6",
+    "Mm.": "66.0",
+    "Una.": "60.5",
+    "Overall": "61.0"
+   },
+   "RAGAnything": {
+    "Aca.": "61.4",
+    "Fin.": "67.0",
+    "Gov.": "61.5",
+    "Law.": "60.2",
+    "News": "66.3",
+    "Txt.": "85.0",
+    "Mm.": "76.3",
+    "Una.": "46.0",
+    "Overall": "63.4"
+   }
+  },
+  "grid": [
+   [
+    "Method",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Types",
+    "Types",
+    "Types",
+    "Overall"
+   ],
+   [
+    "Method",
+    "Aca.",
+    "Fin.",
+    "Gov.",
+    "Law.",
+    "News",
+    "Txt.",
+    "Mm.",
+    "Una.",
+    "Overall"
+   ],
+   [
+    "GPT-4o-mini",
+    "40.3",
+    "46.9",
+    "60.3",
+    "59.2",
+    "61.0",
+    "61.0",
+    "43.8",
+    "49.6",
+    "51.2"
+   ],
+   [
+    "LightRAG",
+    "53.8",
+    "56.2",
+    "59.5",
+    "61.8",
+    "65.7",
+    "85.0",
+    "59.7",
+    "46.8",
+    "58.4"
+   ],
+   [
+    "MMGraphRAG",
+    "64.3",
+    "52.8",
+    "64.9",
+    "40.0",
+    "61.5",
+    "67.6",
+    "66.0",
+    "60.5",
+    "61.0"
+   ],
+   [
+    "RAGAnything",
+    "61.4",
+    "67.0",
+    "61.5",
+    "60.2",
+    "66.3",
+    "85.0",
+    "76.3",
+    "46.0",
+    "63.4"
+   ]
+  ],
+  "source": {
+   "sha256": "76010e1a57af4641fcc8d4122b00c854f529c8cffa1ebd22c6901767f28461ef"
+  }
+ },
+ {
+  "table_id": "raganything_t3",
+  "paper": "raganything",
+  "paper_title": "RAG-Anything",
+  "table_no": "Table 3",
+  "dataset": "MMLongBench",
+  "caption": "Accuracy (%) on MMLongBench across different domains and overall performance.",
+  "page": 8,
+  "unit": "%",
+  "metrics": [
+   "Res.",
+   "Tut.",
+   "Acad.",
+   "Guid.",
+   "Broch.",
+   "Admin.",
+   "Fin.",
+   "Overall"
+  ],
+  "comparison_metrics": [
+   "Overall",
+   "Res.",
+   "Acad."
+  ],
+  "methods": [
+   "GPT-4o-mini",
+   "LightRAG",
+   "MMGraphRAG",
+   "RAGAnything"
+  ],
+  "method_display": {},
+  "metric_display": {},
+  "values": {
+   "GPT-4o-mini": {
+    "Res.": 35.5,
+    "Tut.": 44.0,
+    "Acad.": 24.6,
+    "Guid.": 33.1,
+    "Broch.": 29.5,
+    "Admin.": 46.8,
+    "Fin.": 31.1,
+    "Overall": 33.5
+   },
+   "LightRAG": {
+    "Res.": 40.8,
+    "Tut.": 34.1,
+    "Acad.": 36.2,
+    "Guid.": 39.4,
+    "Broch.": 41.0,
+    "Admin.": 44.4,
+    "Fin.": 38.3,
+    "Overall": 38.9
+   },
+   "MMGraphRAG": {
+    "Res.": 40.8,
+    "Tut.": 36.5,
+    "Acad.": 35.7,
+    "Guid.": 35.8,
+    "Broch.": 28.2,
+    "Admin.": 46.9,
+    "Fin.": 38.5,
+    "Overall": 37.7
+   },
+   "RAGAnything": {
+    "Res.": 46.6,
+    "Tut.": 43.5,
+    "Acad.": 38.7,
+    "Guid.": 43.9,
+    "Broch.": 34.0,
+    "Admin.": 45.7,
+    "Fin.": 43.6,
+    "Overall": 42.8
+   }
+  },
+  "raw": {
+   "GPT-4o-mini": {
+    "Res.": "35.5",
+    "Tut.": "44.0",
+    "Acad.": "24.6",
+    "Guid.": "33.1",
+    "Broch.": "29.5",
+    "Admin.": "46.8",
+    "Fin.": "31.1",
+    "Overall": "33.5"
+   },
+   "LightRAG": {
+    "Res.": "40.8",
+    "Tut.": "34.1",
+    "Acad.": "36.2",
+    "Guid.": "39.4",
+    "Broch.": "41.0",
+    "Admin.": "44.4",
+    "Fin.": "38.3",
+    "Overall": "38.9"
+   },
+   "MMGraphRAG": {
+    "Res.": "40.8",
+    "Tut.": "36.5",
+    "Acad.": "35.7",
+    "Guid.": "35.8",
+    "Broch.": "28.2",
+    "Admin.": "46.9",
+    "Fin.": "38.5",
+    "Overall": "37.7"
+   },
+   "RAGAnything": {
+    "Res.": "46.6",
+    "Tut.": "43.5",
+    "Acad.": "38.7",
+    "Guid.": "43.9",
+    "Broch.": "34.0",
+    "Admin.": "45.7",
+    "Fin.": "43.6",
+    "Overall": "42.8"
+   }
+  },
+  "grid": [
+   [
+    "Method",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Domains",
+    "Overall"
+   ],
+   [
+    "Method",
+    "Res.",
+    "Tut.",
+    "Acad.",
+    "Guid.",
+    "Broch.",
+    "Admin.",
+    "Fin.",
+    "Overall"
+   ],
+   [
+    "GPT-4o-mini",
+    "35.5",
+    "44.0",
+    "24.6",
+    "33.1",
+    "29.5",
+    "46.8",
+    "31.1",
+    "33.5"
+   ],
+   [
+    "LightRAG",
+    "40.8",
+    "34.1",
+    "36.2",
+    "39.4",
+    "41.0",
+    "44.4",
+    "38.3",
+    "38.9"
+   ],
+   [
+    "MMGraphRAG",
+    "40.8",
+    "36.5",
+    "35.7",
+    "35.8",
+    "28.2",
+    "46.9",
+    "38.5",
+    "37.7"
+   ],
+   [
+    "RAGAnything",
+    "46.6",
+    "43.5",
+    "38.7",
+    "43.9",
+    "34.0",
+    "45.7",
+    "43.6",
+    "42.8"
+   ]
+  ],
+  "source": {
+   "sha256": "76010e1a57af4641fcc8d4122b00c854f529c8cffa1ebd22c6901767f28461ef"
+  }
+ },
+ {
+  "table_id": "attention_t2",
+  "paper": "attention",
+  "paper_title": "Attention Is All You Need",
+  "table_no": "Table 2",
+  "dataset": "newstest2014 BLEU",
+  "caption": "The Transformer achieves better BLEU scores than previous state-of-the-art models on the English-to-German and English-to-French newstest2014 tests at a fraction of the training cost.",
+  "page": 8,
+  "unit": "BLEU",
+  "metrics": [
+   "EN-DE",
+   "EN-FR"
+  ],
+  "comparison_metrics": [
+   "EN-DE",
+   "EN-FR"
+  ],
+  "methods": [
+   "ByteNet [18]",
+   "Deep-Att + PosUnk [39]",
+   "GNMT + RL [38]",
+   "ConvS2S [9]",
+   "MoE [32]",
+   "Deep-Att + PosUnk Ensemble [39]",
+   "GNMT + RL Ensemble [38]",
+   "ConvS2S Ensemble [9]",
+   "Transformer (base model)",
+   "Transformer (big)"
+  ],
+  "method_display": {
+   "ByteNet [18]": "ByteNet",
+   "Deep-Att + PosUnk [39]": "Deep-Att + PosUnk",
+   "GNMT + RL [38]": "GNMT + RL",
+   "ConvS2S [9]": "ConvS2S",
+   "MoE [32]": "MoE",
+   "Deep-Att + PosUnk Ensemble [39]": "Deep-Att + PosUnk Ensemble",
+   "GNMT + RL Ensemble [38]": "GNMT + RL Ensemble",
+   "ConvS2S Ensemble [9]": "ConvS2S Ensemble",
+   "Transformer (base model)": "Transformer base",
+   "Transformer (big)": "Transformer big"
+  },
+  "metric_display": {},
+  "values": {
+   "ByteNet [18]": {
+    "EN-DE": 23.75,
+    "EN-FR": null
+   },
+   "Deep-Att + PosUnk [39]": {
+    "EN-DE": null,
+    "EN-FR": 39.2
+   },
+   "GNMT + RL [38]": {
+    "EN-DE": 24.6,
+    "EN-FR": 39.92
+   },
+   "ConvS2S [9]": {
+    "EN-DE": 25.16,
+    "EN-FR": 40.46
+   },
+   "MoE [32]": {
+    "EN-DE": 26.03,
+    "EN-FR": 40.56
+   },
+   "Deep-Att + PosUnk Ensemble [39]": {
+    "EN-DE": null,
+    "EN-FR": 40.4
+   },
+   "GNMT + RL Ensemble [38]": {
+    "EN-DE": 26.3,
+    "EN-FR": 41.16
+   },
+   "ConvS2S Ensemble [9]": {
+    "EN-DE": 26.36,
+    "EN-FR": 41.29
+   },
+   "Transformer (base model)": {
+    "EN-DE": 27.3,
+    "EN-FR": 38.1
+   },
+   "Transformer (big)": {
+    "EN-DE": 28.4,
+    "EN-FR": 41.8
+   }
+  },
+  "raw": {
+   "ByteNet [18]": {
+    "EN-DE": "23.75",
+    "EN-FR": ""
+   },
+   "Deep-Att + PosUnk [39]": {
+    "EN-DE": "",
+    "EN-FR": "39.2"
+   },
+   "GNMT + RL [38]": {
+    "EN-DE": "24.6",
+    "EN-FR": "39.92"
+   },
+   "ConvS2S [9]": {
+    "EN-DE": "25.16",
+    "EN-FR": "40.46"
+   },
+   "MoE [32]": {
+    "EN-DE": "26.03",
+    "EN-FR": "40.56"
+   },
+   "Deep-Att + PosUnk Ensemble [39]": {
+    "EN-DE": "",
+    "EN-FR": "40.4"
+   },
+   "GNMT + RL Ensemble [38]": {
+    "EN-DE": "26.30",
+    "EN-FR": "41.16"
+   },
+   "ConvS2S Ensemble [9]": {
+    "EN-DE": "26.36",
+    "EN-FR": "41.29"
+   },
+   "Transformer (base model)": {
+    "EN-DE": "27.3",
+    "EN-FR": "38.1"
+   },
+   "Transformer (big)": {
+    "EN-DE": "28.4",
+    "EN-FR": "41.8"
+   }
+  },
+  "grid": [
+   [
+    "Model",
+    "BLEU",
+    "BLEU",
+    "Training Cost (FLOPs)",
+    "Training Cost (FLOPs)"
+   ],
+   [
+    "Model",
+    "EN-DE",
+    "EN-FR",
+    "EN-DE",
+    "EN-FR"
+   ],
+   [
+    "ByteNet [18]",
+    "23.75",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Deep-Att + PosUnk [39]",
+    "",
+    "39.2",
+    "",
+    "1.0· 1020"
+   ],
+   [
+    "GNMT + RL [38]",
+    "24.6",
+    "39.92",
+    "2.3 · 1019",
+    "1.4· 1020"
+   ],
+   [
+    "ConvS2S [9]",
+    "25.16",
+    "40.46",
+    "9.6 · 1018",
+    "1.5· 1020"
+   ],
+   [
+    "MoE [32]",
+    "26.03",
+    "40.56",
+    "2.0 · 1019",
+    "1.2 · 1020"
+   ],
+   [
+    "Deep-Att + PosUnk Ensemble [39]",
+    "",
+    "40.4",
+    "",
+    "8.0 · 1020"
+   ],
+   [
+    "GNMT + RL Ensemble [38]",
+    "26.30",
+    "41.16",
+    "1.8· 1020",
+    "1.1 · 1021"
+   ],
+   [
+    "ConvS2S Ensemble [9]",
+    "26.36",
+    "41.29",
+    "7.7. 1019",
+    "1.2 · 1021"
+   ],
+   [
+    "Transformer (base model)",
+    "27.3",
+    "38.1",
+    "3.3 · 1018",
+    ""
+   ],
+   [
+    "Transformer (big)",
+    "28.4",
+    "41.8",
+    "2.3 · 1019",
+    ""
+   ]
+  ],
+  "source": {
+   "sha256": "58eca93c7b887c8fc3f2f255b8bcae178dd3a35d44aceee37a475bed24d7756e"
+  }
+ },
+ {
+  "table_id": "lora_t1",
+  "paper": "lora",
+  "paper_title": "LoRA",
+  "table_no": "Table 1",
+  "dataset": "GPT-2 medium inference latency",
+  "caption": "Inference latency of a single forward pass in GPT-2 medium measured in milliseconds, averaged over 100 trials.",
+  "page": 4,
+  "unit": "ms",
+  "metrics": [
+   "batch32_seq512",
+   "batch16_seq256",
+   "batch1_seq128"
+  ],
+  "comparison_metrics": [
+   "batch32_seq512",
+   "batch16_seq256",
+   "batch1_seq128"
+  ],
+  "methods": [
+   "Fine-Tune/LoRA",
+   "AdapterL",
+   "AdapterH"
+  ],
+  "method_display": {},
+  "metric_display": {
+   "batch32_seq512": "batch=32/seq=512",
+   "batch16_seq256": "batch=16/seq=256",
+   "batch1_seq128": "batch=1/seq=128"
+  },
+  "values": {
+   "Fine-Tune/LoRA": {
+    "batch32_seq512": 1449.4,
+    "batch16_seq256": 338.0,
+    "batch1_seq128": 19.8
+   },
+   "AdapterL": {
+    "batch32_seq512": 1482.0,
+    "batch16_seq256": 354.8,
+    "batch1_seq128": 23.9
+   },
+   "AdapterH": {
+    "batch32_seq512": 1492.2,
+    "batch16_seq256": 366.3,
+    "batch1_seq128": 25.8
+   }
+  },
+  "raw": {
+   "Fine-Tune/LoRA": {
+    "batch32_seq512": "1449.4±0.8",
+    "batch16_seq256": "338.0±0.6",
+    "batch1_seq128": "19.8±2.7"
+   },
+   "AdapterL": {
+    "batch32_seq512": "1482.0±1.0 (+2.2%)",
+    "batch16_seq256": "354.8±0.5 (+5.0%)",
+    "batch1_seq128": "23.9±2.1 (+20.7%)"
+   },
+   "AdapterH": {
+    "batch32_seq512": "1492.2±1.0 (+3.0%)",
+    "batch16_seq256": "366.3±0.5 (+8.4%)",
+    "batch1_seq128": "25.8±2.2 (+30.3%)"
+   }
+  },
+  "grid": [
+   [
+    "Batch Size Sequence Length |Θ|",
+    "32",
+    "16",
+    "1 128"
+   ],
+   [
+    "Batch Size Sequence Length |Θ|",
+    "512 0.5M",
+    "256 11M",
+    "11M"
+   ],
+   [
+    "Fine-Tune/LoRA",
+    "1449.4±0.8",
+    "338.0±0.6",
+    "19.8±2.7"
+   ],
+   [
+    "AdapterL AdapterH",
+    "1482.0±1.0 (+2.2%)",
+    "354.8±0.5 (+5.0%)",
+    "23.9±2.1 (+20.7%)"
+   ],
+   [
+    "AdapterL AdapterH",
+    "1492.2±1.0 (+3.0%)",
+    "366.3±0.5 (+8.4%)",
+    "25.8±2.2 (+30.3%)"
+   ]
+  ],
+  "source": {
+   "sha256": "41821393ffab37c3b96ea52a2ed710d9309eb06c2619ef02ca9c6032543dde9a"
+  }
+ },
+ {
+  "table_id": "qlora_t1",
+  "paper": "qlora",
+  "paper_title": "QLoRA",
+  "table_no": "Table 1",
+  "dataset": "Vicuna Elo rating",
+  "caption": "Elo ratings for a competition between models, averaged for 10,000 random comparisons.",
+  "page": 2,
+  "unit": "Elo",
+  "metrics": [
+   "Size",
+   "Elo"
+  ],
+  "comparison_metrics": [
+   "Elo"
+  ],
+  "methods": [
+   "GPT-4",
+   "Guanaco 65B",
+   "Guanaco 33B",
+   "Vicuna 13B",
+   "ChatGPT",
+   "Guanaco 13B",
+   "Bard",
+   "Guanaco 7B"
+  ],
+  "method_display": {},
+  "metric_display": {},
+  "values": {
+   "GPT-4": {
+    "Size": null,
+    "Elo": 1348.0
+   },
+   "Guanaco 65B": {
+    "Size": 41.0,
+    "Elo": 1022.0
+   },
+   "Guanaco 33B": {
+    "Size": 21.0,
+    "Elo": 992.0
+   },
+   "Vicuna 13B": {
+    "Size": 26.0,
+    "Elo": 974.0
+   },
+   "ChatGPT": {
+    "Size": null,
+    "Elo": 966.0
+   },
+   "Guanaco 13B": {
+    "Size": 10.0,
+    "Elo": 916.0
+   },
+   "Bard": {
+    "Size": null,
+    "Elo": 902.0
+   },
+   "Guanaco 7B": {
+    "Size": 6.0,
+    "Elo": 879.0
+   }
+  },
+  "raw": {
+   "GPT-4": {
+    "Size": "",
+    "Elo": "1348 ± 1"
+   },
+   "Guanaco 65B": {
+    "Size": "41 GB",
+    "Elo": "1022 ± 1"
+   },
+   "Guanaco 33B": {
+    "Size": "21 GB",
+    "Elo": "992 ± 1"
+   },
+   "Vicuna 13B": {
+    "Size": "26 GB",
+    "Elo": "974 ± 1"
+   },
+   "ChatGPT": {
+    "Size": "",
+    "Elo": "966 ± 1"
+   },
+   "Guanaco 13B": {
+    "Size": "10 GB",
+    "Elo": "916 ± 1"
+   },
+   "Bard": {
+    "Size": "",
+    "Elo": "902 ± 1"
+   },
+   "Guanaco 7B": {
+    "Size": "6 GB",
+    "Elo": "879 ± 1"
+   }
+  },
+  "grid": [
+   [
+    "Model",
+    "Size",
+    "Elo"
+   ],
+   [
+    "GPT-4",
+    "",
+    "1348 ± 1"
+   ],
+   [
+    "Guanaco 65B",
+    "41 GB",
+    "1022 ± 1"
+   ],
+   [
+    "Guanaco 33B",
+    "21 GB",
+    "992 ± 1"
+   ],
+   [
+    "Vicuna 13B",
+    "26 GB",
+    "974 ± 1"
+   ],
+   [
+    "ChatGPT",
+    "",
+    "966 ± 1"
+   ],
+   [
+    "Guanaco 13B",
+    "10 GB",
+    "916 ± 1"
+   ],
+   [
+    "Bard",
+    "",
+    "902 ± 1"
+   ],
+   [
+    "Guanaco 7B",
+    "6 GB",
+    "879 ± 1"
+   ]
+  ],
+  "source": {
+   "sha256": "4df1c96ad91ff43be5b010fdb3fc6c254d4fb0b9ca46cd2ce3bc20c27da67a5c"
+  }
+ },
+ {
+  "table_id": "bert_t1",
+  "paper": "bert",
+  "paper_title": "BERT",
+  "table_no": "Table 1",
+  "dataset": "GLUE",
+  "caption": "GLUE Test results, scored by the eval server.",
+  "page": null,
+  "unit": "%",
+  "metrics": [
+   "QQP",
+   "QNLI",
+   "SST-2",
+   "CoLA",
+   "STS-B",
+   "MRPC",
+   "RTE",
+   "Average"
+  ],
+  "comparison_metrics": [
+   "RTE",
+   "Average",
+   "SST-2",
+   "CoLA"
+  ],
+  "methods": [
+   "Pre-OpenAI SOTA",
+   "BiLSTM+ELMo+Attn",
+   "OpenAI GPT",
+   "BERT-base",
+   "BERT-large"
+  ],
+  "method_display": {
+   "Pre-OpenAI SOTA": "Pre-OpenAI SOTA",
+   "BiLSTM+ELMo+Attn": "BiLSTM+ELMo+Attn",
+   "OpenAI GPT": "OpenAI GPT",
+   "BERT-base": "BERT-base",
+   "BERT-large": "BERT-large"
+  },
+  "metric_display": {},
+  "values": {
+   "Pre-OpenAI SOTA": {
+    "QQP": 66.1,
+    "QNLI": 82.3,
+    "SST-2": 93.2,
+    "CoLA": 35.0,
+    "STS-B": 81.0,
+    "MRPC": 86.0,
+    "RTE": 61.7,
+    "Average": 74.0
+   },
+   "BiLSTM+ELMo+Attn": {
+    "QQP": 64.8,
+    "QNLI": 79.8,
+    "SST-2": 90.4,
+    "CoLA": 36.0,
+    "STS-B": 73.3,
+    "MRPC": 84.9,
+    "RTE": 56.8,
+    "Average": 71.0
+   },
+   "OpenAI GPT": {
+    "QQP": 70.3,
+    "QNLI": 87.4,
+    "SST-2": 91.3,
+    "CoLA": 45.4,
+    "STS-B": 80.0,
+    "MRPC": 82.3,
+    "RTE": 56.0,
+    "Average": 75.1
+   },
+   "BERT-base": {
+    "QQP": 71.2,
+    "QNLI": 90.5,
+    "SST-2": 93.5,
+    "CoLA": 52.1,
+    "STS-B": 85.8,
+    "MRPC": 88.9,
+    "RTE": 66.4,
+    "Average": 79.6
+   },
+   "BERT-large": {
+    "QQP": 72.1,
+    "QNLI": 92.7,
+    "SST-2": 94.9,
+    "CoLA": 60.5,
+    "STS-B": 86.5,
+    "MRPC": 89.3,
+    "RTE": 70.1,
+    "Average": 82.1
+   }
+  },
+  "raw": {
+   "Pre-OpenAI SOTA": {
+    "QQP": "66.1",
+    "QNLI": "82.3",
+    "SST-2": "93.2",
+    "CoLA": "35.0",
+    "STS-B": "81.0",
+    "MRPC": "86.0",
+    "RTE": "61.7",
+    "Average": "74.0"
+   },
+   "BiLSTM+ELMo+Attn": {
+    "QQP": "64.8",
+    "QNLI": "79.8",
+    "SST-2": "90.4",
+    "CoLA": "36.0",
+    "STS-B": "73.3",
+    "MRPC": "84.9",
+    "RTE": "56.8",
+    "Average": "71.0"
+   },
+   "OpenAI GPT": {
+    "QQP": "70.3",
+    "QNLI": "87.4",
+    "SST-2": "91.3",
+    "CoLA": "45.4",
+    "STS-B": "80.0",
+    "MRPC": "82.3",
+    "RTE": "56.0",
+    "Average": "75.1"
+   },
+   "BERT-base": {
+    "QQP": "71.2",
+    "QNLI": "90.5",
+    "SST-2": "93.5",
+    "CoLA": "52.1",
+    "STS-B": "85.8",
+    "MRPC": "88.9",
+    "RTE": "66.4",
+    "Average": "79.6"
+   },
+   "BERT-large": {
+    "QQP": "72.1",
+    "QNLI": "92.7",
+    "SST-2": "94.9",
+    "CoLA": "60.5",
+    "STS-B": "86.5",
+    "MRPC": "89.3",
+    "RTE": "70.1",
+    "Average": "82.1"
+   }
+  },
+  "grid": [
+   [
+    "System",
+    "MNLI-(m/mm)",
+    "QQP",
+    "QNLI",
+    "SST-2",
+    "CoLA",
+    "STS-B",
+    "MRPC",
+    "RTE",
+    "Average"
+   ],
+   [
+    "",
+    "392k",
+    "363k",
+    "108k",
+    "67k",
+    "8.5k",
+    "5.7k",
+    "3.5k",
+    "2.5k",
+    "-"
+   ],
+   [
+    "Pre-OpenAI SOTA",
+    "80.6/80.1",
+    "66.1",
+    "82.3",
+    "93.2",
+    "35.0",
+    "81.0",
+    "86.0",
+    "61.7",
+    "74.0"
+   ],
+   [
+    "BiLSTM+ELMo+Attn",
+    "76.4/76.1",
+    "64.8",
+    "79.8",
+    "90.4",
+    "36.0",
+    "73.3",
+    "84.9",
+    "56.8",
+    "71.0"
+   ],
+   [
+    "OpenAI GPT",
+    "82.1/81.4",
+    "70.3",
+    "87.4",
+    "91.3",
+    "45.4",
+    "80.0",
+    "82.3",
+    "56.0",
+    "75.1"
+   ],
+   [
+    "BERT BASE {}_{\\textsc{BASE}}",
+    "84.6/83.4",
+    "71.2",
+    "90.5",
+    "93.5",
+    "52.1",
+    "85.8",
+    "88.9",
+    "66.4",
+    "79.6"
+   ],
+   [
+    "BERT LARGE {}_{\\textsc{LARGE}}",
+    "86.7/85.9",
+    "72.1",
+    "92.7",
+    "94.9",
+    "60.5",
+    "86.5",
+    "89.3",
+    "70.1",
+    "82.1"
+   ]
+  ],
+  "source": {
+   "sha256": "1232529f946afb4ffca245f36517c0fd974b8b8a9d53c883a239308e82e6b81b"
+  }
+ },
+ {
+  "table_id": "rag_t5",
+  "paper": "rag",
+  "paper_title": "RAG",
+  "table_no": "Table 5",
+  "dataset": "MSMARCO",
+  "caption": "RAG results on MSMARCO and Jeopardy QGen.",
+  "page": null,
+  "unit": "%",
+  "metrics": [
+   "MSMARCO",
+   "Jeopardy QGen"
+  ],
+  "comparison_metrics": [
+   "MSMARCO"
+  ],
+  "methods": [
+   "Gold",
+   "BART",
+   "RAG-Token",
+   "RAG-Seq."
+  ],
+  "method_display": {},
+  "metric_display": {},
+  "values": {
+   "Gold": {
+    "MSMARCO": 89.6,
+    "Jeopardy QGen": 90.0
+   },
+   "BART": {
+    "MSMARCO": 70.7,
+    "Jeopardy QGen": 32.4
+   },
+   "RAG-Token": {
+    "MSMARCO": 77.8,
+    "Jeopardy QGen": 46.8
+   },
+   "RAG-Seq.": {
+    "MSMARCO": 83.5,
+    "Jeopardy QGen": 53.8
+   }
+  },
+  "raw": {
+   "Gold": {
+    "MSMARCO": "89.6%",
+    "Jeopardy QGen": "90.0%"
+   },
+   "BART": {
+    "MSMARCO": "70.7%",
+    "Jeopardy QGen": "32.4%"
+   },
+   "RAG-Token": {
+    "MSMARCO": "77.8%",
+    "Jeopardy QGen": "46.8%"
+   },
+   "RAG-Seq.": {
+    "MSMARCO": "83.5%",
+    "Jeopardy QGen": "53.8%"
+   }
+  },
+  "grid": [
+   [
+    "",
+    "MSMARCO",
+    "Jeopardy QGen"
+   ],
+   [
+    "Gold",
+    "89.6%",
+    "90.0%"
+   ],
+   [
+    "BART",
+    "70.7%",
+    "32.4%"
+   ],
+   [
+    "RAG-Token",
+    "77.8%",
+    "46.8%"
+   ],
+   [
+    "RAG-Seq.",
+    "83.5%",
+    "53.8%"
+   ]
+  ],
+  "source": {
+   "sha256": "463443e36d199da817891151bc5970cefe34006d82d9c320c676da157d942196"
+  }
+ },
+ {
+  "table_id": "dpo_t2",
+  "paper": "dpo",
+  "paper_title": "DPO",
+  "table_no": "Table 2",
+  "dataset": "human preference",
+  "caption": "Human win rates and GPT-4 agreement for DPO, SFT and PPO.",
+  "page": null,
+  "unit": "%",
+  "metrics": [
+   "Human win %",
+   "GPT-4 (S) win %",
+   "GPT-4 (C) win %"
+  ],
+  "comparison_metrics": [
+   "Human win %"
+  ],
+  "methods": [
+   "DPO",
+   "SFT",
+   "PPO-1"
+  ],
+  "method_display": {},
+  "metric_display": {},
+  "values": {
+   "DPO": {
+    "Human win %": 58.0,
+    "GPT-4 (S) win %": 47.0,
+    "GPT-4 (C) win %": 54.0
+   },
+   "SFT": {
+    "Human win %": 43.0,
+    "GPT-4 (S) win %": 27.0,
+    "GPT-4 (C) win %": 32.0
+   },
+   "PPO-1": {
+    "Human win %": 17.0,
+    "GPT-4 (S) win %": 13.0,
+    "GPT-4 (C) win %": 12.0
+   }
+  },
+  "raw": {
+   "DPO": {
+    "Human win %": "58",
+    "GPT-4 (S) win %": "47",
+    "GPT-4 (C) win %": "54"
+   },
+   "SFT": {
+    "Human win %": "43",
+    "GPT-4 (S) win %": "27",
+    "GPT-4 (C) win %": "32"
+   },
+   "PPO-1": {
+    "Human win %": "17",
+    "GPT-4 (S) win %": "13",
+    "GPT-4 (C) win %": "12"
+   }
+  },
+  "grid": [
+   [
+    "",
+    "DPO",
+    "SFT",
+    "PPO-1"
+   ],
+   [
+    "N respondents",
+    "272",
+    "122",
+    "199"
+   ],
+   [
+    "GPT-4 (S) win %",
+    "47",
+    "27",
+    "13"
+   ],
+   [
+    "GPT-4 (C) win %",
+    "54",
+    "32",
+    "12"
+   ],
+   [
+    "Human win %",
+    "58",
+    "43",
+    "17"
+   ],
+   [
+    "GPT-4 (S)-H agree",
+    "70",
+    "77",
+    "86"
+   ],
+   [
+    "GPT-4 (C)-H agree",
+    "67",
+    "79",
+    "85"
+   ],
+   [
+    "H-H agree",
+    "65",
+    "-",
+    "87"
+   ]
+  ],
+  "source": {
+   "sha256": "41e1ad32906a688e3b925aa525be4c2d8e5b6405eda90d5c7c69357426d50070"
+  }
+ }
+]

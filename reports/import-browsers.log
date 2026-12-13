@@ -1,0 +1,4 @@
+PASS LoRA fallback, candidates=2, Table 16 p23, pp +2.2, PDF markers=3
+PASS Attention candidates=1, merged BLEU header, +1.1 score, wrong unit and wrong PDF rejected
+PASS QLoRA candidates=9, Table 5 from dual-column layout, +6.7 pp
+PASS sliced parse original page offset, 390px, no external requests or page errors

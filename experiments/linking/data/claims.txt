@@ -1,0 +1,73 @@
+# id|group|intended table|target|reference|column|relation (gt/lt/ge/le)|unit (order/points/relative)|threshold (- for order)|claim
+D01|alias|de1|DeBERTa-large|ELECTRA-large|CoLA|gt|order|-|看 CoLA，论文提出的解耦注意力大版比采用替换词检测预训练的大版得分更高。
+D02|alias|de1|XLNet-large|DeBERTa-large|SST-2|gt|order|-|在 GLUE 的情感二分类上，使用排列语言建模的那个大号模型比 DeBERTa-large 分数高。
+D03|alias|de1|RoBERTa-large|BERT-large|GLUE Avg|ge|points|5|就 GLUE 均分来说，改进 BERT 预训练的 RoBERTa 大版比原始 BERT 的大版至少高 5 分。
+D04|alias|de2|Megatron-3.9B|Megatron-1.3B|RACE|lt|order|-|只看 RACE，39 亿参数的 Megatron 比 13 亿参数那版更低。
+D05|alias|de2|ALBERT-xxlarge|ALBERT-large|SQuAD v2.0 EM|gt|order|-|SQuAD 2.0 精确匹配中，ALBERT 的超大号比普通 large 高。
+D06|alias|de2|RoBERTa-large|DeBERTa-large|ReCoRD F1|gt|order|-|ReCoRD 的 F1 上，大号 RoBERTa 比作者主推的解耦注意力大模型高。
+D07|alias|de2|Megatron-336M|Megatron-1.3B|SQuAD v1.1 F1|lt|order|-|在 SQuAD 1.1 的 F1 上，三亿多参数的 Megatron 比十三亿的 Megatron 更低。
+D08|role|de1|DeBERTa-large|XLNet-large|GLUE Avg|ge|points|1|把 XLNet-large 当基线，DeBERTa-large 在 GLUE 平均分上至少高 1 分。
+D09|role|de1|RoBERTa-large|ELECTRA-large|RTE|lt|order|-|以 ELECTRA-large 为参照，RoBERTa-large 的 RTE 低。
+D10|role|de1|DeBERTa-large|BERT-large|MNLI-m|ge|relative|5|在 GLUE 开发集，取 BERT-large 的 MNLI 同域成绩作分母，DeBERTa-large 相对至少增长 5%。
+D11|role|de2|XLNet-large|DeBERTa-large|SQuAD v2.0 F1|gt|order|-|相比 DeBERTa-large，XLNet-large 的 SQuAD 2.0 F1 更高。
+D12|role|de2|ALBERT-large|ALBERT-xxlarge|RACE|le|points|10|以 ALBERT-xxlarge 的 RACE 为基线，ALBERT-large 至少低 10 分。
+D13|role|de2|Megatron-1.3B|Megatron-3.9B|MNLI-m|gt|order|-|先用 Megatron-3.9B 当对照，再看 Megatron-1.3B，后者在这张阅读理解汇总表里的 MNLI-m 得分更高。
+D14|role|de2|BERT-large|RoBERTa-large|NER F1|le|relative|1|相对 RoBERTa-large 的 CoNLL NER F1，BERT-large 至少低了 1%。
+D15|missing|de2|ALBERT-large|RoBERTa-large|ReCoRD F1|lt|order|-|ReCoRD 的 F1 上，ALBERT-large 比 RoBERTa-large 低。
+D16|missing|de2|XLNet-large|BERT-large|NER F1|gt|order|-|在 CoNLL 的 NER F1 上，XLNet-large 比 BERT-large 更高。
+D17|missing|de2|DeBERTa-large|Megatron-836M|SQuAD v2.0 F1|gt|order|-|关于 SQuAD 2.0 F1，DeBERTa-large 比 Megatron-836M 得分高。
+D18|missing|de1|RoBERTa-large|DeBERTa-large|MNLI-m|gt|order|-|限定在报告 GLUE 均分的那张表，RoBERTa-large 的 MNLI-m 比 DeBERTa-large 高。
+D19|missing|de2|DeBERTa-large|ELECTRA-large|SQuAD v2.0 EM|gt|order|-|在 SQuAD 2.0 EM 上，DeBERTa-large 比 ELECTRA-large 得分高。
+D20|missing|de2|Megatron-3.9B|DeBERTa-large|MNLI-m|gt|order|-|限定在同时列 RACE 和阅读理解结果的表，Megatron-3.9B 的 MNLI-m 比 DeBERTa-large 高。
+J01|alias|jc1|Ours|ColBERTv2|ar|gt|order|-|在反论点检索这项里，Jina 作者提出的第二代多语检索器比 Santhanam 的原版 ColBERT v2 得分更高。
+J02|alias|jc1|answerai-v1|Ours|tc|gt|order|-|看 BEIR 的 TREC-COVID，AnswerAI 的小型后交互模型比论文自家的 Jina-ColBERT-v2 得分高。
+J03|alias|jc1|Ours|BM25|nq|ge|points|30|在 Natural Questions 上，本文的多语 late-interaction 模型比传统词法检索基线至少高 30 分。
+J04|alias|jc2|ColBERTv2|Ours|Tech.|gt|order|-|只看 LoTTE 科技类，Santhanam 的二代 ColBERT 比 Jina 自家二代更高。
+J05|alias|jc2|BM25|ColBERTv2|Wri.|lt|order|-|LoTTE 写作类的 Success@5 中，词法基线比原版轻量后交互 ColBERT 的第二版低。
+J06|alias|jc3|Ours|mDPR-ZS|zh|gt|order|-|MIRACL 中文检索，这篇论文的系统比从未在 MIRACL 上微调的 mDPR 分高。
+J07|alias|jc3|mDPR-FT|mDPR-ZS|bn|lt|order|-|MIRACL 孟加拉语中，用目标数据训练过的 mDPR 比它的直接零样本版本低。
+J08|role|jc1|Ours|answerai-v1|BEIR avg|gt|order|-|以 answerai-v1 为参照，Jina-ColBERT-v2 的 BEIR 均分更高。
+J09|role|jc1|ColBERTv2|BM25|hp|ge|points|7|相较 BM25，ColBERTv2 在 HotpotQA 上至少高 7 分。
+J10|role|jc1|BM25|Ours|sf|lt|order|-|用 Jina-ColBERT-v2 作对照，BM25 在 SciFact 得分更低。
+J11|role|jc2|Ours|ColBERTv2|LoTTE avg|ge|relative|6|用 ColBERTv2 当分母，LoTTE 平均 Success@5 上 Jina-ColBERT-v2 相对至少增长 6%。
+J12|role|jc2|ColBERTv2|BM25|Life.|lt|order|-|相对 BM25 的 LoTTE 生活类得分，ColBERTv2 更低。
+J13|role|jc3|mDPR-FT|Ours|MIRACL avg|gt|order|-|把 Jina-ColBERT-v2 当参照，mDPR-FT 的 MIRACL 开发集平均更高。
+J14|role|jc3|mDPR-ZS|mDPR-FT|ar|le|points|20|对照 mDPR-FT，mDPR-ZS 在 MIRACL 阿拉伯语上至少低 20 分。
+J15|missing|jc3|mDPR-FT|Ours|de|gt|order|-|MIRACL 德语切片中，mDPR-FT 比 Jina-ColBERT-v2 更高。
+J16|missing|jc2|answerai-v1|BM25|Life.|gt|order|-|在 LoTTE 生活类的 Success@5 上，answerai-v1 比 BM25 高。
+J17|missing|jc3|ColBERTv2|Ours|ja|gt|order|-|在 MIRACL 日语上，ColBERTv2 比 Jina-ColBERT-v2 得分更高。
+J18|missing|jc1|Ours|ColBERTv2|nq|gt|order|-|看 English BEIR 的 NQ，Jina-ColBERT-v2 比 ColBERTv2 更高。
+J19|missing|jc3|mDPR-FT|mDPR-ZS|zh|gt|order|-|限定 MIRACL 中文切片，mDPR-FT 比 mDPR-ZS 分数更高。
+J20|missing|jc1|BM25|mDPR-ZS|nf|gt|order|-|在 NFCorpus，BM25 比 mDPR-ZS 的 nDCG@10 更高。
+B01|alias|bg2|All|Dense+Sparse|MKQA Avg|gt|order|-|MKQA 平均召回中，将三种检索信号全部融合的版本比只融合稠密和稀疏的版本更高。
+B02|alias|bg2|Multi-vec|Dense|zh cn|gt|order|-|在 MKQA 中国大陆中文，M3 用多向量交互的配置比它只用一个稠密向量的配置高。
+B03|alias|bg2|E5mistral-7b|mE5large|de|lt|order|-|MKQA 德语里，用七十亿参数 Mistral 的 E5 比常规 multilingual E5 large 得分更低。
+B04|alias|bg3|Dense-w.o.long (MCLS)|Dense-w.o.long|MLDR Avg|gt|order|-|对都没用长文档训练的两个版本，MLDR 均分中采用多 CLS 池化的那个比普通移除长文版本高。
+B05|alias|bg3|Sparse|Dense+Sparse|zh|gt|order|-|看 MLDR 中文，仅使用词权重的稀疏 M3 比把稠密分数也融合进去的双路 M3 得分高。
+B06|alias|bg3|Dense|Dense-w.o.long|en|ge|points|10|英文长文上，正常训练的 M3 单向量检索比去掉长文微调数据的普通稠密版至少高 10 分。
+B07|role|bg2|Dense|Sparse|MKQA Avg|ge|points|25|把 Sparse 当对照，Dense 在 MKQA 平均上至少高 25 分。
+B08|role|bg2|All|Multi-vec|ja|lt|order|-|以 Multi-vec 为基线，All 在 MKQA 日语更低。
+B09|role|bg2|mE5large|mContriever|zh hk|le|relative|10|若分母取 mContriever 的 MKQA 香港中文成绩，mE5large 相对至少下降 10%。
+B10|role|bg3|All|Dense+Sparse|zh|gt|order|-|相较 Dense+Sparse，All 在 MLDR 中文得分更高。
+B11|role|bg3|Multi-vec|Sparse|ja|le|points|2|以 Sparse 作参照，Multi-vec 在 MLDR 日语至少低 2 分。
+B12|role|bg3|Dense|BM25|de|gt|order|-|先拿 BM25 做对照，再看 Dense，后者在 MLDR 德语更高。
+B13|missing|bg3|jina-embeddings-v2-base-en|Dense|zh|lt|order|-|在 MLDR 中文，jina-embeddings-v2-base-en 比 Dense 分数低。
+B14|missing|bg3|OpenAI-3|E5mistral-7b|en|gt|order|-|MLDR 英文上，OpenAI-3 比 E5mistral-7b 得分高。
+B15|missing|bg2|Dense-w.o.long (MCLS)|Dense|zh tw|gt|order|-|MKQA 台湾中文评测中，Dense-w.o.long (MCLS) 比 Dense 高。
+B16|missing|bg2|M3 Reranker v2|Sparse|ja|gt|order|-|MKQA 日语里，M3 Reranker v2 比 Sparse 得分高。
+B17|missing|bg2|Dense|BM25|km|gt|order|-|在跨语言找英文的 MKQA 高棉语设定，Dense 比 BM25 得分高。
+B18|missing|bg3|Sparse|All|MLDR Avg|gt|order|-|限定在多语长文测试的 MLDR，Sparse 的 MLDR 平均高于 All。
+B19|missing|bg3|mE5large|mDPR|ar|gt|order|-|根据长文档测试表，mE5large 在 MLDR 阿语比 mDPR 分数高。
+B20|missing|bg2|jina-embeddings-v2-base-en|mDPR|zh cn|gt|order|-|在 MKQA 简体中文，jina-embeddings-v2-base-en 比 mDPR 分数高。
+E01|alias|me4|mE5large-instruct|mE5large|R@100|gt|order|-|MIRACL 的前百召回上，经过指令训练的多语 E5 大模型比普通大版更高。
+E02|alias|me4|BM25|mE5small|nDCG@10|gt|order|-|看 MIRACL 的 nDCG@10，传统词项检索基线比多语 E5 的小号模型高。
+E03|alias|me5|LaBSE|mE5base|Tatoeba|gt|order|-|在 Tatoeba 上，使用语言无关 BERT 句向量的基线比多语 E5 的 base 模型得分高。
+E04|alias|me5|mE5large|mE5large-instruct|BUCC 2018|gt|order|-|BUCC 2018 中，没有做过指令调优的多语 E5 大版比指令版分数更高。
+E05|role|me4|mE5base|mE5small|nDCG@10|ge|points|1|以 mE5small 为基线，mE5base 在 MIRACL 的 nDCG@10 至少高 1 分。
+E06|role|me4|mE5large-instruct|mE5large|nDCG@10|gt|order|-|对照 mE5large，mE5large-instruct 在 MIRACL nDCG@10 的数值更高。
+E07|role|me5|mE5base|LaBSE|Tatoeba|lt|order|-|以 LaBSE 为参照，mE5base 的 Tatoeba 得分更低。
+E08|role|me5|mE5large|mE5small|BUCC 2018|ge|relative|5|如果分母取 mE5small 的 BUCC 2018 成绩，mE5large 相对至少增长 5%。
+E09|missing|me4|LaBSE|BM25|R@100|gt|order|-|在 MIRACL 的 R@100，LaBSE 比 BM25 更高。
+E10|missing|me5|mE5large-instruct|mDPR|BUCC 2018|gt|order|-|在 BUCC 2018，mE5large-instruct 比 mDPR 更高。
+E11|missing|me5|mE5large|mE5small|Tatoeba|lt|order|-|限定双语句对挖掘表，mE5large 在 Tatoeba 比 mE5small 更低。
+E12|missing|me4|mE5base|mDPR|R@100|gt|order|-|限定多语检索开发集，mE5base 在 MIRACL 的 R@100 比 mDPR 更高。

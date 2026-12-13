@@ -1,0 +1,1405 @@
+[
+  {
+    "file": "RAG-Anything_2510.12323v1.pdf",
+    "sha256": "3e278ab46a87681b4abc1bccf9c78cdf8721c3318ca0d251d620bfc85c54523b",
+    "pages": 18,
+    "scanned": 18,
+    "directMs": 88,
+    "direct": [
+      {
+        "page": 8,
+        "table": 2,
+        "columns": [
+          {
+            "metric": "Aca.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Fin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Gov.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Law.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "News",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Txt.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Mm.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Una.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table": 3,
+        "columns": [
+          {
+            "metric": "Res.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Tut.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Acad.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Guid.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Broch.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Admin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Fin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table": 4,
+        "columns": [
+          {
+            "metric": "Aca.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Fin.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Gov.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Law.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "News",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Txt.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Mm.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Una.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "raw": 6,
+    "alignMs": 15,
+    "mineru": [
+      {
+        "page": 7,
+        "table": 1,
+        "columns": [
+          {
+            "metric": "# Avg. Pages",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table": 2,
+        "columns": [
+          {
+            "metric": "Domains / Aca.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Fin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Gov.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Law.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / News",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Types / Txt.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Types / Mm.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Types / Una.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table": 3,
+        "columns": [
+          {
+            "metric": "Domains / Res.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Tut.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Acad.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Guid.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Broch.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Admin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Domains / Fin.",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table": 4,
+        "columns": [
+          {
+            "metric": "Domains / Aca.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Domains / Fin.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Domains / Gov.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Domains / Law.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Domains / News",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Types / Txt.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Types / Mm.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Types / Una.",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Overall",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "raganything-3fa314b845eb4e5d",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-fece4f5eeff46593",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-414689c9b924ef07",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-bbbe9eeb71d9005c",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-df63c24a279b37a2",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-2bf234ef2221baa6",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-1d6d6791d1de69ea",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-ff6ac6bae909f905",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-9c5ff7939374311d",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-2b69392e2d40b9dd",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-7a992cd3c797dd3e",
+        "direct": "hit",
+        "mineru": "hit"
+      },
+      {
+        "id": "raganything-43612f95b4439465",
+        "direct": "hit",
+        "mineru": "hit"
+      }
+    ]
+  },
+  {
+    "file": "attention-v7.pdf",
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "pages": 15,
+    "scanned": 15,
+    "directMs": 96,
+    "direct": [],
+    "raw": 4,
+    "alignMs": 8,
+    "mineru": [
+      {
+        "page": 8,
+        "table": 2,
+        "columns": [
+          {
+            "metric": "BLEU / EN-DE",
+            "rows": 8,
+            "anchors": 1,
+            "header": true
+          },
+          {
+            "metric": "BLEU / EN-FR",
+            "rows": 9,
+            "anchors": 0,
+            "header": false
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "attention-9d55b4e22254f333",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-0655606a827b07b5",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-a4435f24cce22f34",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-9441a598060d9141",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-1322d90460dcf55d",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-0ef5147bb12a0890",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-5285e1bab1daf919",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-8ba453c6ae4f501f",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-bc394f7ee4aa54d8",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-730312458eb995bf",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-24553d8d421579f0",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "attention-b516396fd7e7eafa",
+        "direct": "table",
+        "mineru": "hit"
+      }
+    ]
+  },
+  {
+    "file": "bert.pdf",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "pages": 16,
+    "scanned": 16,
+    "directMs": 58,
+    "direct": [],
+    "raw": 8,
+    "alignMs": 11,
+    "mineru": [
+      {
+        "page": 6,
+        "table": 1,
+        "columns": [
+          {
+            "metric": "QQP 363k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "QNLI 108k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "SST-2 67k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "CoLA 8.5k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "STS-B 5.7k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "MRPC 3.5k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "RTE 2.5k",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "Average",
+            "rows": 5,
+            "anchors": 5,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "bert-4caa80dc89fff00e",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "bert-5ab236c471609532",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-09ad3f48a0eb9160",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-f7fe4242103b07d9",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-d0299e0e2a00de5b",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "bert-3d54cb132afc4044",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-9fa62056dcf03617",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-de7d07e830898474",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-5e967cbf7fc570b3",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-eecbd7d79ffc3fd8",
+        "direct": "table",
+        "mineru": "row"
+      },
+      {
+        "id": "bert-2b514b721e6d0c61",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "bert-2e04db4489866bde",
+        "direct": "table",
+        "mineru": "row"
+      }
+    ]
+  },
+  {
+    "file": "dpo.pdf",
+    "sha256": "92cb3a2b71362acda98a789b03d88688fd33cf5fcf13f81d2b1de30ee7d3b67a",
+    "pages": 27,
+    "scanned": 27,
+    "directMs": 76,
+    "direct": [],
+    "raw": 10,
+    "alignMs": 11,
+    "mineru": [
+      {
+        "page": 9,
+        "table": 1,
+        "columns": [
+          {
+            "metric": "Win rate vs. ground truth / Temp 0",
+            "rows": 2,
+            "anchors": 2,
+            "header": false
+          },
+          {
+            "metric": "Win rate vs. ground truth / Temp 0.25",
+            "rows": 2,
+            "anchors": 2,
+            "header": false
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table": 2,
+        "columns": [
+          {
+            "metric": "DPO / 272 / 47 / 54 / 58",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "SFT / 122 / 27 / 32 / 43",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          },
+          {
+            "metric": "PPO-1 / 199 / 13 / 12 / 17",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "dpo-9fbec35f695b690b",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-55369f15e95855a8",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-dae70918c54f27b9",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-7fd6548affddaaae",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-7145c397af825fe9",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-fbb4144dacabd8f7",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-8d3e23cf73926908",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-ecec563ffaf15e51",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-8ff060895eef76c1",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-c3aefab27a1e4c49",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-b16ae52d80ad88e5",
+        "direct": "table",
+        "mineru": "column"
+      },
+      {
+        "id": "dpo-5d863e2f698e75e4",
+        "direct": "table",
+        "mineru": "column"
+      }
+    ]
+  },
+  {
+    "file": "lora-v2.pdf",
+    "sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+    "pages": 26,
+    "scanned": 26,
+    "directMs": 173,
+    "direct": [],
+    "raw": 18,
+    "alignMs": 25,
+    "mineru": [
+      {
+        "page": 17,
+        "table": 8,
+        "columns": [
+          {
+            "metric": "MNLI-m (Val. Acc./%)",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          },
+          {
+            "metric": "RTE (Val. Acc./%)",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 23,
+        "table": 16,
+        "columns": [
+          {
+            "metric": "MNLI(m)-100",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "MNLI(m)-1k",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "MNLI(m)-10k",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "MNLI(m)-392K",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "lora-ffd2ad74adfc44ff",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-62e21b3b05a917ba",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-2c13e98fd04bb3f2",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-1efbcecbf52c3875",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-d4c27be81321c20f",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-2cb46d1ff0225889",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-8dfd58950a08709b",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-8bff89113d9b74fb",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-6130c78e3c70007f",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-8ed79639ce4b0033",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-3443ca67ba7f4cae",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "lora-661ef48bf62de03a",
+        "direct": "table",
+        "mineru": "table"
+      }
+    ]
+  },
+  {
+    "file": "qlora-v1.pdf",
+    "sha256": "33a4e757c19d6ea8d3cca8958fce8fe405e290272e135c99ee66065c775d5bd1",
+    "pages": 26,
+    "scanned": 26,
+    "directMs": 64,
+    "direct": [
+      {
+        "page": 8,
+        "table": 4,
+        "columns": [
+          {
+            "metric": "Mean",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table": 8,
+        "columns": [
+          {
+            "metric": "LLaMA-65B",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          },
+          {
+            "metric": "GPT-3",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          },
+          {
+            "metric": "OPT-175B",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          },
+          {
+            "metric": "Guanaco-65B",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 24,
+        "table": 11,
+        "columns": [
+          {
+            "metric": "Mean",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "raw": 13,
+    "alignMs": 22,
+    "mineru": [
+      {
+        "page": 7,
+        "table": 3,
+        "columns": [
+          {
+            "metric": "GLUE (Acc.) RoBERTa-large",
+            "rows": 5,
+            "anchors": 5,
+            "header": false
+          },
+          {
+            "metric": "Super-NaturalInstructions (RougeL) / T5-80M",
+            "rows": 6,
+            "anchors": 6,
+            "header": true
+          },
+          {
+            "metric": "Super-NaturalInstructions (RougeL) / T5-250M",
+            "rows": 6,
+            "anchors": 6,
+            "header": true
+          },
+          {
+            "metric": "Super-NaturalInstructions (RougeL) / T5-780M",
+            "rows": 6,
+            "anchors": 6,
+            "header": true
+          },
+          {
+            "metric": "Super-NaturalInstructions (RougeL) / T5-3B",
+            "rows": 6,
+            "anchors": 6,
+            "header": true
+          },
+          {
+            "metric": "Super-NaturalInstructions (RougeL) / T5-11B",
+            "rows": 5,
+            "anchors": 5,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table": 2,
+        "columns": [
+          {
+            "metric": "Mean PPL",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table": 4,
+        "columns": [
+          {
+            "metric": "Mean 5-shot MMLU Accuracy / 7B / Alpaca",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Mean 5-shot MMLU Accuracy / 13B / Alpaca",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Mean 5-shot MMLU Accuracy / 33B / Alpaca",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Mean 5-shot MMLU Accuracy / 65B / Alpaca",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          },
+          {
+            "metric": "Mean",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table": 5,
+        "columns": [
+          {
+            "metric": "7B",
+            "rows": 9,
+            "anchors": 9,
+            "header": true
+          },
+          {
+            "metric": "13B",
+            "rows": 9,
+            "anchors": 9,
+            "header": true
+          },
+          {
+            "metric": "33B",
+            "rows": 9,
+            "anchors": 9,
+            "header": true
+          },
+          {
+            "metric": "65B",
+            "rows": 9,
+            "anchors": 9,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table": 7,
+        "columns": [
+          {
+            "metric": "Vicuna 80 Human raters / Rank",
+            "rows": 8,
+            "anchors": 7,
+            "header": true
+          },
+          {
+            "metric": "Vicuna 80 GPT-4 / Rank",
+            "rows": 8,
+            "anchors": 7,
+            "header": true
+          },
+          {
+            "metric": "Open Assistant 953 GPT-4 / Rank",
+            "rows": 7,
+            "anchors": 7,
+            "header": true
+          },
+          {
+            "metric": "Median Rank",
+            "rows": 8,
+            "anchors": 7,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table": 8,
+        "columns": [
+          {
+            "metric": "GPT-3",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          },
+          {
+            "metric": "OPT-175B",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          },
+          {
+            "metric": "Guanaco-65B",
+            "rows": 10,
+            "anchors": 10,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 24,
+        "table": 10,
+        "columns": [
+          {
+            "metric": "Unnatural Instructions",
+            "rows": 2,
+            "anchors": 2,
+            "header": false
+          },
+          {
+            "metric": "Chip2",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          },
+          {
+            "metric": "Alpaca",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          },
+          {
+            "metric": "FLAN v2",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          },
+          {
+            "metric": "Mean",
+            "rows": 2,
+            "anchors": 2,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 24,
+        "table": 11,
+        "columns": [
+          {
+            "metric": "Chip 2",
+            "rows": 4,
+            "anchors": 4,
+            "header": false
+          },
+          {
+            "metric": "3",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Unnatural Instructions / 1",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Unnatural Instructions / 2",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Unnatural Instructions / 3",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "FLAN v2 / 1",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "FLAN v2 / 2",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "FLAN v2 / 3",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "FLAN v2 / Mean",
+            "rows": 3,
+            "anchors": 3,
+            "header": true
+          }
+        ]
+      },
+      {
+        "page": 25,
+        "table": 12,
+        "columns": [
+          {
+            "metric": "Guanaco 7B",
+            "rows": 6,
+            "anchors": 6,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "qlora-08b1e5f19d9e43ad",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-cdab2698bb840b68",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-e5aee583e881d8c8",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-5176f82c236b356c",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-448201bc5f7d4ee1",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-74ff69ed65465afe",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-b480f7ada3167ee3",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-92892d57f4f78f95",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-46ec97c3a63c2d84",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-cb45df474485a4b7",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-d25b873c3a71fb57",
+        "direct": "table",
+        "mineru": "table"
+      },
+      {
+        "id": "qlora-999241804d338647",
+        "direct": "table",
+        "mineru": "table"
+      }
+    ]
+  },
+  {
+    "file": "rag.pdf",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "pages": 19,
+    "scanned": 19,
+    "directMs": 54,
+    "direct": [],
+    "raw": 7,
+    "alignMs": 8,
+    "mineru": [
+      {
+        "page": 8,
+        "table": 5,
+        "columns": [
+          {
+            "metric": "MSMARCO",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          },
+          {
+            "metric": "Jeopardy QGen",
+            "rows": 4,
+            "anchors": 4,
+            "header": true
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "targets": [
+      {
+        "id": "rag-a970474edf90a4a9",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-bfabf9343611e9be",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-deb0ec6b2796ad2a",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-fc9f55a7da2b964a",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-a1c79a65d5f0e5ac",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-0bee8537602c1d8a",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-628562079bf64f1e",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-49b83ce44a6f488d",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-f11d8f86b48d03fe",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-bc950a850f0af8ac",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-247f2aae026089e2",
+        "direct": "table",
+        "mineru": "hit"
+      },
+      {
+        "id": "rag-8a130fea8fadc959",
+        "direct": "table",
+        "mineru": "hit"
+      }
+    ]
+  }
+]
