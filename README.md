@@ -62,7 +62,7 @@ python3 -B server.py --offline
 python3 -B server.py --gguf /path/to/model.gguf --mineru /path/to/mineru
 ```
 
-[安装说明](INSTALL.md) · [模型接口与隐私说明](PaperClaim_模型接口说明.md) · [Qwen 实测](reports/qwen.log) · [MinerU 实测](reports/live.log)。本机服务只支持单用户回环访问。部署静态站点时只发布 `docs/`。
+[安装说明](INSTALL.md) · [模型接口与隐私说明](MODEL_API.md) · [Qwen 实测](reports/qwen.log) · [MinerU 实测](reports/live.log)。本机服务只支持单用户回环访问。部署静态站点时只发布 `docs/`。
 
 ## 前期基础与本阶段工作
 
